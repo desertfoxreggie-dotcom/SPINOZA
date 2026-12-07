@@ -1,437 +1,2011 @@
-SPINOZA — MASTER DOCUMENT
+SPINOZA — MASTER PROJECT DOCUMENT
 
-Kurucu ve proje sahibi: Reginald Rodion Özsoy
+Belge sürümü: 2.0
+Tarih: 7 Aralık 2026
 Proje adı: SPINOZA
 Slogan: Bilginin ve düşüncenin özgür alanı.
-Belge sürümü: 1.0
-Tarih: 7 Aralık 2026
+Kurucu ve proje sahibi: Reginald Rodion Özsoy
+Belge durumu: Ana proje şartnamesi
+Öncelik: Bu belge, önceki ana proje belgesinin yerine geçer.
 
 ---
 
-1. PROJENİN TANIMI
+İÇİNDEKİLER
 
-SPINOZA; edebiyat, bilim ve düşünce üretimini, paylaşımını ve keşfini bir araya getiren bağımsız bir dijital yayın platformudur.
+1. Projenin kimliği ve tanımı
+2. Vizyon, misyon ve temel ilkeler
+3. Hedefler ve başarı ölçütleri
+4. Hedef kullanıcılar ve kullanım senaryoları
+5. Platformun genel yapısı
+6. Kullanıcı hesapları ve profiller
+7. Kullanıcı rolleri ve yetki sistemi
+8. Edebiyat yayın sistemi
+9. Bilimsel yayın sistemi
+10. Akademik hakemlik sistemi
+11. Moderasyon ve içerik denetimi
+12. Şikâyet, itiraz ve uyuşmazlık süreçleri
+13. Telif hakları ve eser lisansları
+14. Arama, keşif ve sınıflandırma
+15. Sosyal etkileşim ve topluluk özellikleri
+16. Bildirim sistemi
+17. Yönetim paneli
+18. Tasarım sistemi ve kullanıcı deneyimi
+19. Erişilebilirlik standartları
+20. Teknik mimari ve teknoloji tercihleri
+21. Veritabanı tasarımı
+22. API ve uygulama iletişimi
+23. Güvenlik standartları
+24. Kişisel verilerin korunması ve gizlilik
+25. Dosya ve medya yönetimi
+26. Performans ve ölçeklenebilirlik
+27. Test ve kalite güvencesi
+28. Hata yönetimi, izleme ve kayıt sistemi
+29. Yedekleme ve felaket kurtarma
+30. Yayınlama ve dağıtım
+31. Sıfır bütçe stratejisi ve sürdürülebilirlik
+32. Geliştirme yol haritası
+33. Proje geliştirme ve kodlama kuralları
+34. Yayına çıkış şartları
+35. Gelecekte değerlendirilecek özellikler
+36. Açık kararlar ve değişiklik yönetimi
+37. Proje sahipliği ve son hükümler
+38. Teknik ve hukuki referanslar
 
-Platformun amacı, insanların eserlerini yayımlayabileceği, bilimsel çalışmalarını paylaşabileceği ve farklı düşünceleri keşfedebileceği profesyonel bir dijital ortam oluşturmaktır.
+---
 
-Temel ilkeler:
+1. PROJENİN KİMLİĞİ VE TANIMI
 
-- Özgür düşünce.
-- Bilimsel yaklaşım.
-- Edebî üretim.
-- Fikrî mülkiyet haklarının korunması.
-- Şeffaf yönetim.
-- Güvenlik ve mahremiyet.
-- Erişilebilirlik.
-- Sürdürülebilirlik.
+SPINOZA; edebiyat, bilim, felsefe ve düşünce alanlarında üretim yapan insanların eserlerini yayımlayabileceği, okuyabileceği, değerlendirebileceği ve keşfedebileceği bağımsız bir dijital yayın platformudur.
 
-2. PROJENİN HEDEFLERİ
+Platform, yalnızca yazı paylaşma sitesi olarak tasarlanmayacaktır. Edebî eserlerin, bilimsel çalışmaların ve düşünsel içeriklerin düzenli biçimde yayımlandığı; içeriklerin denetlendiği; eser sahipliğinin korunduğu; bilimsel değerlendirme süreçlerinin yürütülebildiği kapsamlı bir dijital yayın ortamı olacaktır.
 
-- Başlangıçta sıfır bütçeyle geliştirme.
-- Profesyonel kullanıcı deneyimi.
-- 10.000+ kullanıcıyı destekleyebilecek mimari.
+SPINOZA'nın temel yaklaşımı, nitelikli bilgi ve düşünce üretimini desteklemek, üreticilere profesyonel bir yayın ortamı sunmak ve okuyucuların güvenilir içeriklere ulaşmasını sağlamaktır.
+
+Platformun temel bölümleri:
+
+- Edebiyat.
+- Bilim.
+- Felsefe.
+- Düşünce.
+- Makaleler.
+- Kitaplar.
+- Şiirler.
+- Öyküler.
+- Romanlar.
+- Denemeler.
+- Araştırma çalışmaları.
+- Kullanıcı profilleri.
+- Arama ve keşif.
+- Moderasyon.
+- Akademik hakemlik.
+- Topluluk ve etkileşim.
+
+SPINOZA'nın temel dili Türkçe olacaktır. Gelecekte farklı dillerin eklenmesine uygun bir altyapı kurulacaktır.
+
+2. VİZYON, MİSYON VE TEMEL İLKELER
+
+2.1. Vizyon
+
+Edebiyat, bilim ve düşünce alanlarında nitelikli üretimin desteklendiği, güvenilir ve profesyonel bir dijital yayın platformu oluşturmak.
+
+2.2. Misyon
+
+- Eser sahiplerine yayın imkânı sunmak.
+- Bilimsel üretimi desteklemek.
+- Edebî üretimi teşvik etmek.
+- Farklı düşüncelerin ifade edilebildiği bir ortam oluşturmak.
+- Kullanıcıların fikrî mülkiyet haklarını korumak.
+- Nitelikli içeriklerin keşfedilmesini kolaylaştırmak.
+- Bilimsel değerlendirme kültürünü desteklemek.
+- Şeffaf ve gerekçeli moderasyon uygulamak.
+
+2.3. Temel ilkeler
+
+1. Özgür düşünce.
+2. Bilimsel dürüstlük.
+3. Edebî üretim.
+4. Fikrî mülkiyetin korunması.
+5. Tarafsız ve gerekçeli moderasyon.
+6. Kullanıcı mahremiyeti.
+7. Veri güvenliği.
+8. Erişilebilirlik.
+9. Şeffaflık.
+10. Sürdürülebilirlik.
+11. Teknik kalite.
+12. Kullanıcı haklarına saygı.
+
+Platform, hukuka aykırı içerikleri koruma veya sınırsız ifade özgürlüğü adı altında zararlı faaliyetlere izin verme amacı taşımaz.
+
+3. HEDEFLER VE BAŞARI ÖLÇÜTLERİ
+
+3.1. Başlangıç hedefleri
+
+- Mümkün olduğunca sıfır bütçeyle geliştirme.
+- Profesyonel bir tasarım ve kullanıcı deneyimi.
+- Güvenli kullanıcı hesapları.
+- Edebiyat ve bilim yayın sistemlerinin oluşturulması.
+- Moderasyon ve akademik hakemlik altyapısının kurulması.
 - Mobil ve masaüstü uyumluluğu.
-- Uzun vadeli sürdürülebilirlik.
-- Güvenli ve ölçeklenebilir altyapı.
+- Arama motorları tarafından erişilebilir herkese açık yayın sayfaları.
+- Kullanıcı eserlerinin ve kişisel verilerinin korunması.
 
-10.000 kullanıcı hedefi tasarım hedefidir; gerçek kapasite yük testleriyle doğrulanmalıdır.
+3.2. Ölçeklenme hedefi
 
-3. ANA PLATFORM BÖLÜMLERİ
+İlk mimari, 10.000 veya daha fazla kayıtlı kullanıcıya ulaşabilecek şekilde tasarlanacaktır.
 
-1. Ana sayfa
-2. Edebiyat
-3. Bilim
-4. Felsefe ve düşünce
-5. Makaleler
-6. Kitaplar
-7. Şiirler
-8. Öyküler
-9. Romanlar
-10. Denemeler
-11. Kullanıcı profilleri
-12. Arama ve keşif
-13. Moderasyon sistemi
-14. Akademik hakemlik
-15. Yönetim paneli
-16. Bildirim merkezi
-17. Kullanıcı ayarları
-18. Hakkında ve iletişim
+Bu sayı, sistemin otomatik olarak 10.000 eşzamanlı kullanıcıyı kaldıracağı anlamına gelmez. Gerçek kapasite aşağıdaki ölçütlerle belirlenecektir:
 
-4. KULLANICI SİSTEMİ
+- Eşzamanlı aktif kullanıcı sayısı.
+- Dakika başına istek sayısı.
+- Günlük trafik.
+- Veritabanı sorgu sayısı.
+- Depolanan dosya miktarı.
+- Dosya indirme ve görüntüleme trafiği.
+- Ortalama yanıt süresi.
+- Hata oranı.
+- Sunucu kaynak tüketimi.
+
+Kapasite iddiaları yük testleriyle doğrulanmadan kesinleştirilmeyecektir.
+
+3.3. Başarı ölçütleri
+
+Platformun başarısı yalnızca kayıtlı kullanıcı sayısıyla ölçülmeyecektir.
+
+Takip edilecek göstergeler:
+
+- Aktif kullanıcı sayısı.
+- Yayınlanan eser sayısı.
+- Onaylanan bilimsel çalışma sayısı.
+- Moderasyon bekleme süresi.
+- Hakemlik tamamlama süresi.
+- Arama sonuçlarının başarısı.
+- Kullanıcıların geri dönüş oranı.
+- Sistem kullanılabilirliği.
+- Güvenlik olayları.
+- İçerik şikâyetlerinin çözüm süresi.
+- Kullanıcı memnuniyeti.
+
+4. HEDEF KULLANICILAR VE KULLANIM SENARYOLARI
+
+SPINOZA aşağıdaki kullanıcı gruplarına hizmet edecektir:
+
+- Şairler.
+- Öykü ve roman yazarları.
+- Deneme yazarları.
+- Araştırmacılar.
+- Akademisyenler.
+- Üniversite öğrencileri.
+- Bilim meraklıları.
+- Felsefe ve düşünce üreticileri.
+- Genel okuyucular.
+
+Temel kullanım senaryoları:
+
+Okuyucu: Platforma girer, içerikleri inceler, arama yapar ve yayımlanmış eserleri okur.
+
+Yazar: Hesap oluşturur, profilini düzenler, eserini taslak olarak kaydeder ve moderasyon için gönderir.
+
+Araştırmacı: Bilimsel çalışma oluşturur, kaynaklarını ekler ve yayın başvurusu yapar.
+
+Hakem: Kendisine atanan bilimsel çalışmayı inceler ve değerlendirme raporu hazırlar.
+
+Moderatör: İçerikleri inceler, kurallara uygunluklarını değerlendirir ve gerekçeli karar verir.
+
+Yönetici: Kullanıcıları, rolleri, sistem ayarlarını ve operasyonel süreçleri yönetir.
+
+5. PLATFORMUN GENEL YAPISI
+
+Ana sayfa aşağıdaki bölümleri içerecektir:
+
+1. Üst gezinme alanı.
+2. SPINOZA logosu.
+3. Ana sayfa bağlantısı.
+4. Edebiyat bölümü.
+5. Bilim bölümü.
+6. Felsefe ve düşünce bölümü.
+7. Arama alanı.
+8. Kullanıcı giriş ve kayıt alanı.
+9. Öne çıkan eserler.
+10. Son yayımlanan eserler.
+11. Öne çıkan bilimsel çalışmalar.
+12. Kategoriler.
+13. Editoryal seçkiler.
+14. Alt bilgi alanı.
+
+Ana sayfa içerikleri yönetim panelinden düzenlenebilir olmalıdır.
+
+Platformun bütün sayfalarında ortak tasarım sistemi ve tutarlı gezinme kullanılmalıdır.
+
+5.1. Edebiyat bölümü
+
+Alt kategoriler:
+
+- Şiir.
+- Öykü.
+- Roman.
+- Deneme.
+- Eleştiri.
+- Günlük.
+- Tiyatro metni.
+- Diğer edebî eserler.
+
+5.2. Bilim bölümü
+
+Alt kategoriler:
+
+- Matematik.
+- Fizik.
+- Kimya.
+- Biyoloji.
+- Bilgisayar bilimleri.
+- Mühendislik.
+- Tıp ve sağlık bilimleri.
+- Sosyal bilimler.
+- Tarih.
+- Dilbilim.
+- Diğer bilimsel alanlar.
+
+Bilimsel kategoriler gerektiğinde alt dallara ayrılabilir.
+
+5.3. Felsefe ve düşünce bölümü
+
+- Felsefe.
+- Etik.
+- Mantık.
+- Siyaset felsefesi.
+- Bilim felsefesi.
+- Estetik.
+- Toplumsal düşünce.
+- Diğer düşünsel çalışmalar.
+
+6. KULLANICI HESAPLARI VE PROFİLLER
+
+6.1. Kayıt
+
+Kayıt sistemi aşağıdaki özellikleri desteklemelidir:
+
+- E-posta adresi.
+- Kullanıcı adı.
+- Parola.
+- E-posta doğrulaması.
+- Kullanım koşullarının kabulü.
+- Gizlilik ve kişisel veri bilgilendirmelerine erişim.
+- Hesap güvenliği.
+
+Kayıt sırasında gereksiz kişisel veri istenmemelidir.
+
+Kullanım koşullarının kabulü, aydınlatma metninin okunmuş sayılması veya açık rıza verilmesiyle birbirine karıştırılmamalıdır.
+
+6.2. Giriş sistemi
+
+- E-posta ve parola ile giriş.
+- Güvenli oturum yönetimi.
+- Oturum kapatma.
+- Parola sıfırlama.
+- Şüpheli girişlerin kontrolü.
+- Gerekli durumlarda ek kimlik doğrulama.
+- Yönetici hesapları için çok faktörlü doğrulama.
+
+6.3. Profil sistemi
+
+Kullanıcı profilleri şu alanları içerebilir:
+
+- Kullanıcı adı.
+- Görünen ad.
+- Profil fotoğrafı.
+- Biyografi.
+- İlgi alanları.
+- Yazar veya araştırmacı tanıtımı.
+- Yayımlanmış eserler.
+- Profil bağlantısı.
+- Hesap oluşturulma tarihi.
+
+Kullanıcı, hangi profil bilgilerinin herkese açık olacağını yönetebilmelidir.
+
+E-posta adresi ve özel hesap bilgileri varsayılan olarak herkese açık gösterilmemelidir.
+
+6.4. Hesap yönetimi
 
 Kullanıcılar:
 
-- Kayıt olabilir.
-- Giriş yapabilir.
-- Profil oluşturabilir.
-- Profil fotoğrafı ekleyebilir.
-- Biyografi yazabilir.
-- Eser yayımlamak için başvurabilir.
-- Taslak oluşturabilir.
-- Eserlerini düzenleyebilir.
-- Yayın durumlarını takip edebilir.
-- Hesaplarını yönetebilir.
+- Parolalarını değiştirebilmelidir.
+- E-posta adreslerini güncelleyebilmelidir.
+- Oturumlarını sonlandırabilmelidir.
+- Bildirim tercihlerini yönetebilmelidir.
+- Kişisel verileriyle ilgili talepler oluşturabilmelidir.
+- Hesaplarını kapatabilmelidir.
+- Hesap silme talebinde bulunabilmelidir.
 
-Kullanıcı rolleri:
+Hesap silme işlemi, hukuki saklama yükümlülükleri ve güvenlik kayıtları dikkate alınarak yürütülmelidir.
 
-- Ziyaretçi
-- Üye
-- Yazar
-- Araştırmacı
-- Moderatör
-- Akademik hakem
-- Yönetici
-- Sistem yöneticisi
+7. KULLANICI ROLLERİ VE YETKİ SİSTEMİ
 
-Yetkiler sunucu tarafında doğrulanmalıdır.
+Yetkilendirme yalnızca arayüzdeki görünürlük kontrollerine bırakılmayacaktır. Her yetki sunucu tarafında doğrulanmalıdır.
 
-5. EDEBİYAT YAYIN SİSTEMİ
+7.1. Roller
 
-Desteklenecek eser türleri:
+Ziyaretçi
 
-- Şiir
-- Öykü
-- Roman
-- Deneme
-- Eleştiri
-- Günlük
-- Diğer edebî çalışmalar
+- Herkese açık sayfaları görüntüler.
+- Yayımlanmış eserleri okur.
+- Arama yapar.
+- Üye olmadan izin verilen içerikleri keşfeder.
 
-Zorunlu yayın kuralı:
+Üye
 
-Bütün edebî eserler yayımlanmadan önce moderatör onayından geçmelidir.
+- Profil oluşturur.
+- Taslak oluşturur.
+- İçerik başvurusu yapar.
+- Kendi eserlerini yönetir.
+- Bildirimlerini görüntüler.
 
-Yayın akışı:
+Yazar
 
-1. Kullanıcı eser oluşturur.
-2. Taslak kaydedilir.
-3. Kullanıcı yayımlanmak üzere gönderir.
-4. Moderatör incelemesi başlar.
-5. Onaylanırsa yayımlanır.
-6. Reddedilirse gerekçe kullanıcıya bildirilir.
-7. Düzeltme istenirse yeniden gönderilebilir.
+- Edebî eser gönderir.
+- Eserlerinin sürümlerini yönetir.
+- Yayın durumlarını takip eder.
 
-6. BİLİMSEL YAYIN SİSTEMİ
+Araştırmacı
 
-Bilimsel içerikler:
+- Bilimsel çalışma gönderir.
+- Bilimsel kaynak ve referans ekler.
+- Hakemlik talebinde bulunabilir.
 
-- Araştırma makaleleri
-- Bilimsel incelemeler
-- Teknik raporlar
-- Akademik yazılar
-- Bilimsel değerlendirmeler
+Yazar ve araştırmacı özellikleri ayrıcalıklı ve birbirini dışlayan hesap türleri olmak zorunda değildir. Bir kullanıcı her iki alanda da üretim yapabilir.
 
-Zorunlu kural:
+Moderatör
 
-Bütün bilimsel yayınlar moderatör onayından geçmelidir.
+- Kendisine atanmış içerikleri inceler.
+- Yayın kararı verir.
+- Düzeltme ister.
+- İçeriği reddeder.
+- Şikâyetleri değerlendirir.
+- Gerekçeli işlem kaydı oluşturur.
 
-Akademik hakemlik sistemi isteğe bağlı olacaktır.
+Akademik hakem
 
-Yazar isterse çalışmasını ayrıca akademik hakem değerlendirmesine gönderebilir.
+- Kendisine atanmış bilimsel çalışmaları inceler.
+- Değerlendirme raporu hazırlar.
+- Revizyon önerir.
+- Çıkar çatışması bildirir.
 
-Hakemlik ve moderasyon birbirinden ayrı süreçlerdir.
+Yönetici
 
-Akademik hakemlik aşamaları:
+- Kullanıcı rollerini yönetir.
+- Moderatör ve hakem atamalarını yönetir.
+- Sistem ayarlarını düzenler.
+- Yönetim raporlarını inceler.
 
-1. Hakemlik talebi.
-2. Hakem atanması.
-3. Çıkar çatışması kontrolü.
-4. Bilimsel değerlendirme.
-5. Hakem raporu.
-6. Gerekirse revizyon.
-7. Nihai moderatör kararı.
+Sistem yöneticisi
 
-Hakemlerin kimliklerinin açıklanması ve raporların paylaşılması ayrıca belirlenecek gizlilik politikasına bağlıdır.
+- Teknik altyapıyı yönetir.
+- Sunucu ve dağıtım ayarlarına erişir.
+- Güvenlik ve operasyon işlemlerini yürütür.
 
-7. TELİF HAKLARI
+Sistem yöneticisi rolü, içeriklerin bilimsel veya edebî niteliği hakkında otomatik karar verme yetkisi anlamına gelmez.
 
-SPINOZA, kullanıcıların eserlerinin mülkiyetini devralmaz.
+7.2. Yetki ilkeleri
 
-- Eserin telif hakkı yazara aittir.
-- Kullanıcı kendi eserini düzenleyebilir.
-- Kullanıcı eserini geri çekebilir.
-- Platform yalnızca hizmeti sunmak için gerekli sınırlı kullanım iznine sahip olur.
-- Kullanıcıların eserleri izinsiz başka amaçlarla kullanılamaz.
-- Açık lisanslar kullanıcı tercihiyle uygulanır.
+- En az ayrıcalık ilkesi uygulanmalıdır.
+- Kullanıcılar yalnızca ihtiyaç duydukları verilere erişebilmelidir.
+- Moderatörler kendilerine atanmamış özel inceleme dosyalarını görememelidir.
+- Hakemler yalnızca kendilerine atanmış çalışmalara erişebilmelidir.
+- Kullanıcılar başka kullanıcıların taslaklarını görememelidir.
+- Yönetici işlemleri kayıt altına alınmalıdır.
+- Rol değişiklikleri denetlenebilir olmalıdır.
+- Yetki yükseltme işlemleri yalnızca yetkili yöneticilerce yapılmalıdır.
+- Kritik yönetici işlemlerinde yeniden kimlik doğrulama istenebilmelidir.
 
-Kullanım koşulları ve telif politikası yayımdan önce hukukî incelemeden geçirilmelidir.
+8. EDEBİYAT YAYIN SİSTEMİ
 
-8. MODERASYON SİSTEMİ
+8.1. Eser oluşturma
 
-Moderatörler:
+Yazarlar aşağıdaki eser türlerinde içerik oluşturabilmelidir:
 
-- İçerikleri inceleyebilir.
-- Yayınları onaylayabilir.
-- Yayınları reddedebilir.
-- Düzeltme isteyebilir.
-- Şikâyetleri değerlendirebilir.
-- Gerekçeli karar verebilir.
+- Şiir.
+- Öykü.
+- Roman.
+- Deneme.
+- Eleştiri.
+- Günlük.
+- Tiyatro metni.
+- Diğer edebî çalışmalar.
 
-Her moderasyon işlemi kayıt altına alınmalıdır.
+8.2. Eser bilgileri
 
-Kullanıcılar kendi gönderilerinin durumunu görebilmelidir.
+Her eser için:
 
-Moderasyon kararlarına itiraz mekanizması geliştirilmelidir.
+- Başlık.
+- Alt başlık.
+- Eser türü.
+- İçerik.
+- Yazar.
+- Kategori.
+- Etiketler.
+- Oluşturulma tarihi.
+- Son düzenlenme tarihi.
+- Kapak görseli (isteğe bağlı).
+- Yayın durumu.
+- Sürüm bilgisi.
 
-9. AKADEMİK HAKEMLİK
+8.3. Taslak sistemi
 
-Hakemler yalnızca kendilerine atanmış bilimsel çalışmalara erişebilmelidir.
+Kullanıcı eserini yayımlamadan önce taslak olarak saklayabilmelidir.
+
+Taslaklar:
+
+- Yalnızca eser sahibi tarafından görüntülenebilmelidir.
+- Düzenlenebilmelidir.
+- Silinebilmelidir.
+- Yayıma gönderilebilmelidir.
+- Otomatik kaydetme özelliğini desteklemelidir.
+
+Otomatik kaydetme işlemi, kullanıcıya kaydın başarılı olduğunu göstermelidir.
+
+8.4. Zorunlu moderasyon
+
+Hiçbir edebî eser moderatör onayı olmadan herkese açık biçimde yayımlanamaz.
+
+Yayın süreci:
+
+1. Yazar eserini oluşturur.
+2. Taslağını kaydeder.
+3. Yayın başvurusu yapar.
+4. Sistem başvuruyu kaydeder.
+5. Moderatör incelemesi başlar.
+6. Moderatör içeriği değerlendirir.
+7. Onay, ret veya düzeltme kararı verir.
+8. Karar kullanıcıya bildirilir.
+9. Gerekirse eser yeniden düzenlenerek gönderilir.
+10. Onaylanan eser yayımlanır.
+
+8.5. Eser sürümleri
+
+Her düzenleme, gerektiğinde yeni bir eser sürümü oluşturmalıdır.
 
 Sistem:
 
-- Hakem daveti
-- Hakem kabulü
-- Çalışma değerlendirmesi
-- Değerlendirme raporu
-- Revizyon talebi
-- Nihai karar
+- Önceki sürümleri saklayabilmelidir.
+- Sürüm tarihlerini kaydetmelidir.
+- Sürüm değişikliklerini karşılaştırabilmelidir.
+- Hatalı düzenlemelerin geri alınmasını desteklemelidir.
 
-özelliklerini desteklemelidir.
+Yayımlanmış eserde önemli değişiklik yapıldığında yeniden moderasyon gerekip gerekmediği kurallarla belirlenmelidir.
 
-Hakem raporları yetkisiz kullanıcılara gösterilmemelidir.
+Önemli içerik değişiklikleri yeni inceleme gerektirmelidir.
 
-10. VERİTABANI MİMARİSİ
+9. BİLİMSEL YAYIN SİSTEMİ
 
-Kavramsal veri varlıkları:
+9.1. Desteklenen çalışma türleri
 
-- Users
-- Profiles
-- Roles
-- Permissions
-- UserRoles
-- Works
-- WorkVersions
-- Categories
-- Tags
-- WorkTags
-- ModerationCases
-- ReviewRequests
-- ReviewerAssignments
-- ReviewReports
-- Notifications
-- Reports
-- AuditLogs
-- Sessions
+- Araştırma makalesi.
+- Derleme makalesi.
+- Teknik rapor.
+- Bilimsel inceleme.
+- Akademik deneme.
+- Vaka veya gözlem raporu.
+- Teorik çalışma.
+- Diğer bilimsel yayınlar.
 
-Veritabanı ilişkileri, indeksler, yedekleme ve migration sistemi düzenli tasarlanmalıdır.
+9.2. Bilimsel çalışma bilgileri
 
-Teknoloji seçimi mevcut kod tabanı incelendikten sonra kesinleştirilmelidir.
+Her çalışma aşağıdaki alanları desteklemelidir:
 
-11. GÜVENLİK
+- Başlık.
+- Özet.
+- Anahtar kelimeler.
+- Yazar veya yazarlar.
+- Kurum bilgisi (isteğe bağlı).
+- Bilim dalı.
+- Alt alan.
+- Ana metin.
+- Kaynakça.
+- Ek dosyalar.
+- Çalışma türü.
+- Yayın durumu.
+- Sürüm numarası.
 
-Zorunlu güvenlik ilkeleri:
+Birden fazla yazarlı çalışmalarda yazar katkıları ve iletişim sorumlusu belirtilebilmelidir.
 
-- Güvenli parola özetleme.
-- Güvenli oturum yönetimi.
-- Sunucu tarafı yetkilendirme.
-- SQL enjeksiyonu koruması.
-- XSS ve CSRF koruması.
-- Hız sınırlama.
-- Güvenli dosya yükleme.
-- E-posta doğrulama.
-- Parola sıfırlama.
-- Yönetici hesaplarının korunması.
-- Gizli anahtarların kaynak koddan ayrı tutulması.
-- Güvenlik kayıtları.
-- Düzenli bağımlılık güncellemeleri.
+9.3. Bilimsel yayın kuralları
 
-12. GİZLİLİK
+Bütün bilimsel çalışmalar yayımlanmadan önce moderatör onayından geçmelidir.
 
-- Gereksiz kişisel veri toplanmamalıdır.
-- Kullanıcı verileri korunmalıdır.
-- Kullanıcıya veri yönetimi seçenekleri sunulmalıdır.
-- Üçüncü taraf hizmetlerle veri paylaşımı açıklanmalıdır.
-- KVKK ve uygulanabilir diğer mevzuata uyulmalıdır.
-- Veri saklama ve silme politikaları oluşturulmalıdır.
+Bilimsel moderasyon ile akademik hakemlik birbirinden farklı süreçlerdir.
 
-13. TASARIM STANDARTLARI
+Moderatörün görevi:
 
-SPINOZA amatör bir blog görünümünde olmamalıdır.
+- Yayın kurallarına uygunluğu kontrol etmek.
+- Açıkça hukuka aykırı veya yasaklı içerikleri değerlendirmek.
+- Temel yayın gerekliliklerini kontrol etmek.
+- Gerekli kaynakça ve beyanların bulunup bulunmadığını incelemek.
+- Uygun olmayan başvuruları gerekçeli biçimde reddetmek.
 
-Tasarım hedefleri:
+Moderatörün onayı, çalışmanın bilimsel olarak kanıtlanmış veya akademik hakemlikten geçmiş olduğu anlamına gelmez.
 
-- Profesyonel görünüm.
-- Modern tipografi.
-- Tutarlı renk paleti.
-- Özenli ikonografi.
-- Mobil uyumluluk.
-- Masaüstü uyumluluk.
-- Hızlı yüklenme.
-- Okuma deneyimine uygun düzen.
-- Erişilebilirlik.
-- Tutarlı animasyonlar.
-- Kullanıcı dostu gezinme.
+9.4. Bilimsel dürüstlük
 
-Bütün sayfalarda ortak tasarım sistemi kullanılmalıdır.
+Platform aşağıdaki ihlallere karşı politika oluşturmalıdır:
 
-14. ARAMA VE KEŞİF
+- İntihal.
+- Kaynak uydurma.
+- Veri uydurma.
+- Veri manipülasyonu.
+- Başkasının çalışmasını izinsiz kullanma.
+- Sahte yazar bilgisi.
+- Çıkar çatışmasını gizleme.
+- Gerekli etik izinleri açıklamama.
+
+İlgili durumlarda yazardan açıklama veya ek belge istenebilir.
+
+Platform, bilimsel çalışmaların doğruluğunu yalnızca otomatik araçlarla kesinleştirdiğini iddia etmemelidir.
+
+9.5. Düzeltme ve geri çekme
+
+Yayımlanmış bilimsel çalışmalarda hata tespit edilirse:
+
+- Yazar düzeltme talebi oluşturabilmelidir.
+- Moderatör incelemesi yapılmalıdır.
+- Gerekli hâllerde düzeltme notu yayımlanmalıdır.
+- Ciddi sorunlarda çalışma geri çekilebilmelidir.
+- Geri çekme gerekçesi kayıt altına alınmalıdır.
+- Önceki sürümler ve karar geçmişi korunmalıdır.
+
+Geri çekilen bir çalışma, gerekli hukuki veya güvenlik gerekçesi yoksa sessizce yok edilmek yerine durum açıklamasıyla gösterilmelidir.
+
+10. AKADEMİK HAKEMLİK SİSTEMİ
+
+10.1. Temel ilke
+
+Akademik hakemlik isteğe bağlıdır.
+
+Yazar, bilimsel çalışmasını yalnızca zorunlu moderasyon sürecine gönderebilir veya ayrıca akademik hakemlik talep edebilir.
+
+Hakemlik hizmeti tamamlanmadan bir çalışma için “hakemli yayın” ifadesi kullanılmamalıdır.
+
+10.2. Hakemlik akışı
+
+1. Yazar hakemlik talebi oluşturur.
+2. Çalışmanın hakemliğe uygunluğu kontrol edilir.
+3. Uygun hakemler belirlenir.
+4. Çıkar çatışması kontrolü yapılır.
+5. Hakem daveti gönderilir.
+6. Hakem daveti kabul veya reddeder.
+7. Kabul eden hakem çalışmayı inceler.
+8. Hakem değerlendirme raporunu gönderir.
+9. Gerekirse revizyon istenir.
+10. Yazar revize edilmiş sürümü gönderir.
+11. Gerekirse yeniden değerlendirme yapılır.
+12. Hakemlik sonucu kaydedilir.
+13. Moderasyon süreci ayrıca tamamlanır.
+
+10.3. Hakem değerlendirme ölçütleri
+
+Hakemler aşağıdaki konuları değerlendirebilmelidir:
+
+- Çalışmanın özgünlüğü.
+- Araştırma sorusunun açıklığı.
+- Yöntemin uygunluğu.
+- Kaynakların yeterliliği.
+- Bulguların sunumu.
+- Sonuçların tutarlılığı.
+- Bilimsel katkı.
+- Etik uygunluk.
+- Yazım ve anlatım kalitesi.
+
+Her bilim dalı için ek değerlendirme ölçütleri tanımlanabilmelidir.
+
+10.4. Hakemlik kararları
+
+- Kabul önerisi.
+- Küçük düzeltme.
+- Büyük düzeltme.
+- Yeniden değerlendirme.
+- Ret önerisi.
+
+Hakem önerisi tek başına otomatik yayın kararı oluşturmaz.
+
+10.5. Hakem gizliliği
+
+Hakemlik sistemi farklı değerlendirme modellerini destekleyecek şekilde tasarlanmalıdır.
+
+Olası modeller:
+
+- Tek taraflı anonim değerlendirme.
+- Çift taraflı anonim değerlendirme.
+- Açık hakemlik.
+
+Başlangıçta hangi modelin kullanılacağı ayrıca kararlaştırılmalıdır.
+
+Hakem kimliği ve raporları yalnızca yetkili kişilerce görüntülenebilmelidir.
+
+10.6. Çıkar çatışması
+
+Hakem:
+
+- Çalışmanın yazarıyla yakın kişisel veya mesleki ilişkisi varsa bildirim yapmalıdır.
+- Çalışmayla ilgili çıkar çatışmasını açıklamalıdır.
+- Uygun olmayan değerlendirmeyi reddedebilmelidir.
+
+Çıkar çatışması bulunan hakem başka bir hakemle değiştirilmelidir.
+
+11. MODERASYON VE İÇERİK DENETİMİ
+
+11.1. Moderasyon ilkeleri
+
+- Şeffaflık.
+- Tarafsızlık.
+- Gerekçeli karar.
+- Tutarlılık.
+- Kullanıcı haklarına saygı.
+- Kayıt ve denetlenebilirlik.
+
+11.2. Yayın durumları
+
+Her içerik aşağıdaki durumlardan birinde bulunabilir:
+
+- Taslak.
+- Gönderildi.
+- İnceleme bekliyor.
+- İnceleniyor.
+- Düzeltme istendi.
+- Yeniden gönderildi.
+- Onaylandı.
+- Yayımlandı.
+- Reddedildi.
+- Geri çekildi.
+- Gizlendi.
+- Arşivlendi.
+
+Durum geçişleri sistem tarafından kontrol edilmelidir.
+
+Örneğin taslak durumundaki bir eser doğrudan yayımlandı durumuna geçirilememelidir.
+
+11.3. Moderasyon paneli
+
+Moderatör panelinde:
+
+- Bekleyen başvurular.
+- İncelenen başvurular.
+- Öncelikli şikâyetler.
+- Eser bilgileri.
+- İçerik önizlemesi.
+- Yazar bilgileri.
+- Önceki kararlar.
+- İnceleme notları.
+- Karar seçenekleri.
+- Gerekçe alanı.
+
+bulunmalıdır.
+
+11.4. Moderasyon kayıtları
+
+Her işlem için:
+
+- İşlem yapan kişi.
+- İşlem tarihi.
+- İşlem türü.
+- İlgili içerik.
+- Önceki durum.
+- Yeni durum.
+- Karar gerekçesi.
+- İlgili başvuru numarası.
+
+kaydedilmelidir.
+
+Kullanıcıya gösterilmeyen özel moderasyon notları ayrıca korunmalıdır.
+
+11.5. Otomatik içerik denetimi
+
+Gelecekte spam, kötü amaçlı bağlantı ve açıkça yasaklı içeriklerin tespitine yardımcı otomatik sistemler kullanılabilir.
+
+Otomatik sistemler:
+
+- Tek başına nihai akademik karar vermemelidir.
+- Tek başına bilimsel doğruluk kararı vermemelidir.
+- Yanlış pozitif sonuçlara karşı itiraz imkânı bırakmalıdır.
+- İnsan moderasyonunun yerini tamamen almamalıdır.
+
+12. ŞİKÂYET, İTİRAZ VE UYUŞMAZLIK SÜREÇLERİ
+
+12.1. Şikâyet sistemi
+
+Kullanıcılar yayımlanmış veya kendilerine gösterilen içerikleri şikâyet edebilmelidir.
+
+Şikâyet nedenleri:
+
+- Telif hakkı ihlali.
+- İntihal şüphesi.
+- Hakaret veya hedef gösterme.
+- Kişisel verilerin izinsiz paylaşılması.
+- Spam.
+- Sahte hesap.
+- Hukuka aykırı içerik.
+- Bilimsel etik ihlali.
+- Diğer kurallara aykırılıklar.
+
+12.2. Şikâyet süreci
+
+1. Kullanıcı şikâyet oluşturur.
+2. Sistem başvuru numarası verir.
+3. Şikâyet ilgili kategoriye yönlendirilir.
+4. Yetkili kişi inceleme yapar.
+5. Gerekirse ek bilgi istenir.
+6. Karar oluşturulur.
+7. Başvuru sahibine sonuç bildirilir.
+8. İşlem kaydedilir.
+
+Kötüye kullanım amaçlı ve tekrarlanan şikâyetler ayrıca değerlendirilebilir.
+
+12.3. İtiraz hakkı
 
 Kullanıcılar:
 
-- Eser başlığıyla arama yapabilmeli.
-- Yazar adına göre arama yapabilmeli.
-- Kategorileri filtreleyebilmeli.
-- Etiketleri kullanabilmeli.
-- Bilimsel ve edebî içerikleri ayırabilmeli.
+- Yayın reddine.
+- Düzeltme kararına.
+- İçeriğin gizlenmesine.
+- Hesap kısıtlamasına.
+- Moderasyon kararlarına.
 
-Yalnızca yayımlanmış ve görünür içerikler herkese açık arama sonuçlarında bulunmalıdır.
+itiraz edebilmelidir.
 
-15. BİLDİRİM SİSTEMİ
+İtirazı mümkün olduğunca ilk kararı veren kişiden farklı yetkili değerlendirmelidir.
 
-Bildirimler:
+12.4. Telif ihlali başvuruları
 
-- Kayıt ve hesap bildirimleri.
-- Eser gönderim bildirimi.
-- Moderasyon sonucu.
-- Düzeltme talebi.
-- Hakemlik süreci.
-- Güvenlik bildirimleri.
+Telif hakkı şikâyetlerinde:
 
-Kullanıcılar uygun bildirim tercihlerini yönetebilmelidir.
+- Başvuru sahibinin kimliği.
+- İhlal edildiği belirtilen eser.
+- İlgili içerik bağlantısı.
+- Hak sahipliği veya temsil yetkisine ilişkin açıklama.
+- İhlalin niteliği.
+- İletişim bilgisi.
 
-16. TEKNİK MİMARİ
+istenebilir.
 
-Mimari aşağıdaki özellikleri desteklemelidir:
+Hukuki gerekliliklere uygun bir bildirim ve değerlendirme prosedürü oluşturulmalıdır.
 
-- Modüler yapı.
-- Güvenli API.
-- Veritabanı katmanı.
-- Kimlik doğrulama.
-- Rol tabanlı yetkilendirme.
-- Dosya depolama.
-- Önbellekleme ihtiyacına uygun altyapı.
-- Hata yönetimi.
-- Loglama.
-- Yedekleme.
-- Otomatik test.
+13. TELİF HAKLARI VE ESER LİSANSLARI
 
-İlk aşamada gereksiz mikroservis karmaşıklığından kaçınılmalıdır.
+13.1. Eser sahipliği
 
-Mevcut depo incelenmeden framework veya hosting sağlayıcısı kesinleştirilmemelidir.
+SPINOZA, kullanıcıların eserlerinin mülkiyetini devralmaz.
 
-17. PERFORMANS VE ÖLÇEKLENEBİLİRLİK
+Eserin hak sahipliği, yürürlükteki mevzuat ve ilgili hak sahipliği ilişkileri çerçevesinde belirlenir.
 
-10.000+ kullanıcı hedefi doğrultusunda:
+Platformun temel ilkeleri:
 
-- Veritabanı indeksleri.
-- Sayfalama.
-- Görsel optimizasyonu.
-- Önbellek.
-- Arka plan görevleri.
-- Yük testleri.
-- Hata izleme.
-- Performans ölçümü.
+- Kullanıcı eserinin haklarını kendisinde tutar.
+- Platform, eser sahipliğini kendi üzerine geçirmez.
+- Kullanıcı eserini düzenleyebilir.
+- Kullanıcı eserini geri çekebilir.
+- Kullanıcı uygun koşullarda eserini başka platformlarda da yayımlayabilir.
+- Kullanıcının hakları, platforma içerik yüklemesiyle ortadan kalkmaz.
+
+13.2. Platforma verilen kullanım izni
+
+Platformun hizmeti sunabilmesi için kullanıcıdan sınırlı bir kullanım izni alması gerekir.
+
+Bu izin yalnızca hizmetin gerektirdiği işlemlerle sınırlı olmalıdır:
+
+- İçeriği sunucuda saklamak.
+- İçeriği teknik olarak işlemek.
+- Kullanıcının seçtiği görünürlük kapsamında görüntülemek.
+- İçeriği yedeklemek.
+- Sayfa ve cihaz uyumluluğu için gerekli teknik biçimlendirmeleri yapmak.
+- Kullanıcının seçtiği yayın biçiminde eseri okuyuculara sunmak.
+
+Bu izin, eserin mülkiyetinin veya bütün mali haklarının platforma devri anlamına gelmemelidir.
+
+13.3. Açık lisanslar
+
+Kullanıcı isterse eserini açık lisansla yayımlayabilmelidir.
+
+Örneğin Creative Commons lisansları değerlendirilebilir.
+
+Açık lisans seçimi:
+
+- İsteğe bağlı olmalıdır.
+- Kullanıcıya açıkça anlatılmalıdır.
+- Lisansın sonuçları gösterilmelidir.
+- Varsayılan olarak etkinleştirilmemelidir.
+
+13.4. Yapay zekâ eğitimi ve üçüncü taraf kullanımı
+
+Kullanıcı eserleri, ayrıca açık ve bilgilendirilmiş bir izin alınmadıkça yapay zekâ eğitimi veya platform dışı ticari veri setleri için kullanılmamalıdır.
+
+Kullanıcı eserleri reklam, yeniden satış veya bağımsız ticari yayın amacıyla otomatik olarak lisanslanmamalıdır.
+
+13.5. Telif ihlalleri
+
+Platform, telif ihlali iddialarını inceleyebilecek bir başvuru mekanizması sağlamalıdır.
+
+Hak sahipliği uyuşmazlıklarında gerekli bilgiler istenmeli ve hukuki yükümlülüklere uygun işlem yapılmalıdır.
+
+13.6. Eserin kaldırılması
+
+Kullanıcı eserini geri çektiğinde:
+
+- Herkese açık görüntülenmesi durdurulmalıdır.
+- Arama sonuçlarından çıkarılmalıdır.
+- Platform içindeki bağlantıları uygun şekilde güncellenmelidir.
+- Yasal olarak saklanması gereken kayıtlar korunmalıdır.
+- Yedeklerden silinme işlemi belirlenen saklama döngüsüne göre gerçekleştirilmelidir.
+
+Bu süreç, ilgili hukuki yükümlülüklerle uyumlu olmalıdır.
+
+14. ARAMA, KEŞİF VE SINIFLANDIRMA
+
+Arama sistemi platformun temel özelliklerinden biridir.
+
+14.1. Arama alanları
+
+- Eser başlığı.
+- Yazar adı.
+- Kullanıcı adı.
+- Anahtar kelimeler.
+- Kategoriler.
+- Etiketler.
+- Bilim dalları.
+- Özet ve açıklamalar.
+
+14.2. Filtreleme
+
+Kullanıcılar:
+
+- Edebiyat veya bilim alanına göre.
+- Eser türüne göre.
+- Kategoriye göre.
+- Yazara göre.
+- Yayın tarihine göre.
+- Etiketlere göre.
+
+filtreleme yapabilmelidir.
+
+14.3. Arama sonuçları
+
+Yalnızca yayımlanmış ve herkese açık içerikler genel arama sonuçlarında görünmelidir.
+
+Taslaklar, hakem raporları, özel başvurular ve moderasyon notları arama motorlarına veya genel arama sistemine sızmamalıdır.
+
+14.4. Arama motoru optimizasyonu
+
+- Anlamlı sayfa başlıkları.
+- Açıklayıcı meta etiketleri.
+- Kanonik URL'ler.
+- Site haritası.
+- Robots kuralları.
+- Yapılandırılmış veri.
+- Mobil uyumluluk.
+- Hızlı sayfa yükleme.
+- Sunucu tarafında render veya ön oluşturma.
 
 uygulanmalıdır.
 
-Sistemin gerçek kapasitesi ölçüm sonuçlarıyla belirlenmelidir.
+15. SOSYAL ETKİLEŞİM VE TOPLULUK ÖZELLİKLERİ
 
-18. TEST VE KALİTE GÜVENCESİ
+Topluluk özellikleri, temel yayın sistemini tamamlayacak şekilde geliştirilecektir.
+
+Değerlendirilebilecek özellikler:
+
+- Eser beğenme.
+- Yorum yapma.
+- Eserleri kaydetme.
+- Kullanıcıları takip etme.
+- Okuma listeleri.
+- Paylaşım bağlantıları.
+- Kullanıcı bildirimleri.
+
+Bu özellikler kötüye kullanım ve spam riskleri dikkate alınarak tasarlanmalıdır.
+
+15.1. Yorum sistemi
+
+- Yorumlar moderasyon kurallarına tabi olmalıdır.
+- Kullanıcılar kendi yorumlarını düzenleyebilmelidir.
+- Yorumlar şikâyet edilebilmelidir.
+- Spam ve taciz önlemleri bulunmalıdır.
+- Yorum silme ve düzenleme geçmişi gerekli durumlarda kayıt altına alınmalıdır.
+
+15.2. Özel mesajlaşma
+
+Özel mesajlaşma başlangıç sürümünde zorunlu değildir.
+
+Bu özellik eklenirse:
+
+- Engelleme.
+- Şikâyet.
+- Spam önleme.
+- Gizlilik.
+- Veri saklama.
+- Yetkisiz erişime karşı koruma.
+
+önceden tasarlanmalıdır.
+
+16. BİLDİRİM SİSTEMİ
+
+Bildirim türleri:
+
+- Kayıt bildirimi.
+- E-posta doğrulama bildirimi.
+- Güvenlik bildirimi.
+- Yeni oturum bildirimi.
+- Eser gönderim bildirimi.
+- Moderasyon sonucu.
+- Düzeltme talebi.
+- Hakem daveti.
+- Hakem raporu.
+- Yayın bildirimi.
+- Şikâyet sonucu.
+- İtiraz sonucu.
+
+Bildirimler uygulama içinden görüntülenebilmelidir.
+
+E-posta bildirimleri, uygun servis ve hukuki gereklilikler doğrultusunda eklenmelidir.
+
+Kullanıcı, zorunlu güvenlik bildirimleri dışında tercihlerini yönetebilmelidir.
+
+17. YÖNETİM PANELİ
+
+Yönetim paneli ayrı ve güvenli bir arayüz olmalıdır.
+
+Bölümleri:
+
+1. Genel kontrol paneli.
+2. Kullanıcı yönetimi.
+3. Rol ve yetki yönetimi.
+4. Moderasyon.
+5. Bilimsel yayın yönetimi.
+6. Hakemlik yönetimi.
+7. Şikâyetler.
+8. İtirazlar.
+9. Kategori yönetimi.
+10. Etiket yönetimi.
+11. Bildirim yönetimi.
+12. Sistem ayarları.
+13. Güvenlik kayıtları.
+14. İşlem geçmişi.
+15. İçerik raporları.
+
+Yönetici paneli yalnızca yetkili hesaplara açık olmalıdır.
+
+Yönetici işlemlerinde güvenli oturum, çok faktörlü doğrulama ve işlem kayıtları uygulanmalıdır.
+
+18. TASARIM SİSTEMİ VE KULLANICI DENEYİMİ
+
+SPINOZA amatör bir blog görünümünde olmamalıdır.
+
+Tasarım dili profesyonel, tutarlı, modern, sade ve içerik okumaya uygun olmalıdır.
+
+18.1. Görsel kimlik
+
+- Özgün logo.
+- Tutarlı renk paleti.
+- Profesyonel tipografi.
+- Tutarlı ikon seti.
+- Dengeli boşluk kullanımı.
+- Düzenli kart tasarımları.
+- Okunabilir içerik alanları.
+- Modern gezinme.
+- Tutarlı sayfa yapıları.
+
+18.2. Tipografi
+
+Okuma deneyimi öncelikli olmalıdır.
+
+- Başlıklar açık bir hiyerarşi taşımalıdır.
+- Gövde metni rahat okunmalıdır.
+- Uzun metinlerde uygun satır uzunluğu kullanılmalıdır.
+- Satır aralıkları dengeli olmalıdır.
+- Türkçe karakterler doğru görüntülenmelidir.
+- Kod, matematik ve bilimsel gösterimler gerektiğinde özel biçimlendirilmelidir.
+
+18.3. Responsive tasarım
+
+Arayüz aşağıdaki ekranlara uyum sağlamalıdır:
+
+- Küçük telefonlar.
+- Büyük telefonlar.
+- Tabletler.
+- Dizüstü bilgisayarlar.
+- Masaüstü ekranlar.
+
+Mobil sürüm, masaüstü tasarımının küçültülmüş ve kullanışsız bir kopyası olmamalıdır.
+
+18.4. Karanlık ve aydınlık tema
+
+Sistem hem açık hem koyu tema desteğine uygun tasarlanmalıdır.
+
+Kullanıcı tercihine göre tema seçebilmelidir.
+
+18.5. Tasarım tutarlılığı
+
+Butonlar, formlar, menüler, kartlar, uyarılar, modal pencereler ve diğer arayüz öğeleri ortak tasarım bileşenleri üzerinden oluşturulmalıdır.
+
+Her sayfada farklı tasarım dili kullanılmamalıdır.
+
+19. ERİŞİLEBİLİRLİK STANDARTLARI
+
+SPINOZA, mümkün olduğunca WCAG 2.2 AA düzeyini hedeflemelidir.
+
+Uygulanacak ilkeler:
+
+- Klavye ile gezinme.
+- Görünür odak göstergeleri.
+- Yeterli renk kontrastı.
+- Ekran okuyucu uyumluluğu.
+- Form alanlarında açıklayıcı etiketler.
+- Görsellerde uygun alternatif metinler.
+- Anlaşılır hata mesajları.
+- Sadece renge bağlı olmayan durum göstergeleri.
+- Hareket azaltma tercihlerine saygı.
+- Uygun başlık hiyerarşisi.
+- Erişilebilir modal ve menüler.
+
+Erişilebilirlik yalnızca son test aşamasında değil, tasarım ve geliştirme sürecinin tamamında dikkate alınmalıdır.
+
+20. TEKNİK MİMARİ VE TEKNOLOJİ TERCİHLERİ
+
+20.1. Genel mimari
+
+SPINOZA başlangıçta modüler monolit mimarisiyle geliştirilecektir.
+
+İlk sürümde mikroservis mimarisi kullanılmayacaktır.
+
+Bunun nedenleri:
+
+- Daha düşük işletim karmaşıklığı.
+- Daha kolay hata ayıklama.
+- Daha basit dağıtım.
+- Daha düşük başlangıç maliyeti.
+- Daha kolay geliştirme ve bakım.
+- Küçük ekiplerle yönetilebilirlik.
+
+Modüller birbirinden mantıksal olarak ayrılmalı; ileride gerekirse bağımsız servislere dönüştürülebilecek şekilde tasarlanmalıdır.
+
+20.2. Ön yüz teknolojileri
+
+Onaylanan temel tercihler:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+
+React, arayüz bileşenlerinin oluşturulmasında kullanılacaktır.
+
+TypeScript, kod güvenliği ve bakım kolaylığı sağlayacaktır.
+
+Vite, geliştirme ve üretim derleme sürecini yönetecektir.
+
+Tailwind CSS, ortak tasarım sisteminin uygulanmasında kullanılacaktır.
+
+20.3. Sunum ve SEO gereksinimi
+
+SPINOZA herkese açık içeriklerin keşfedilmesini hedeflediği için yalnızca istemci tarafında çalışan tek sayfalı uygulama yaklaşımı yeterli kabul edilmeyecektir.
+
+Herkese açık eser sayfaları için:
+
+- Sunucu tarafında render (SSR) veya
+- Statik ön oluşturma (SSG) veya
+- Uygun hibrit render yöntemi
+
+uygulanmalıdır.
+
+Vite tercihi korunurken bu gereksinim uygun bir React uyumlu yönlendirme ve render mimarisiyle karşılanmalıdır.
+
+Bu konu uygulama geliştirmeye başlanmadan önce teknik prototiple doğrulanmalıdır.
+
+20.4. Arka uç
+
+Arka uç, TypeScript tabanlı bir sunucu uygulaması olarak tasarlanacaktır.
+
+Modüller:
+
+- Kimlik doğrulama.
+- Kullanıcı yönetimi.
+- Rol ve yetki yönetimi.
+- Edebiyat yayınları.
+- Bilimsel yayınlar.
+- Moderasyon.
+- Hakemlik.
+- Şikâyetler.
+- Bildirimler.
+- Dosya yönetimi.
+- Arama.
+- Yönetim işlemleri.
+
+Arka uçta iş kuralları tek bir yerde tanımlanmalı ve farklı arayüzler tarafından güvenli biçimde kullanılmalıdır.
+
+20.5. Veritabanı
+
+İlişkisel veritabanı kullanılacaktır.
+
+Temel tercih PostgreSQL'dir.
+
+Nedenleri:
+
+- İlişkisel veri yapısı.
+- İşlem güvenilirliği.
+- İndeksleme.
+- İlişkisel bütünlük.
+- JSON veri desteği.
+- Geniş ekosistem.
+- Uzun vadeli sürdürülebilirlik.
+
+20.6. Dosya depolama
+
+Dosyalar veritabanında büyük ikili veri olarak saklanmamalıdır.
+
+Dosyalar uygun nesne depolama sisteminde tutulmalı; veritabanında dosya kimliği, yolu, boyutu, türü ve sahibi gibi metadata saklanmalıdır.
+
+20.7. Teknoloji seçimi ilkesi
+
+Bir hizmetin ücretsiz plan sunması, onun uzun vadede ücretsiz, kesintisiz veya üretim için yeterli olacağını garanti etmez.
+
+Hizmet seçerken:
+
+- Fiyat.
+- Ücretsiz plan sınırları.
+- Veri merkezi konumu.
+- KVKK uyumluluğu.
+- Yurt dışına veri aktarımı.
+- Yedekleme.
+- Veri dışa aktarma imkânı.
+- Hizmetin duraklatılma koşulları.
+- Trafik limitleri.
+- Sağlayıcıya bağımlılık.
+
+birlikte değerlendirilmelidir.
+
+21. VERİTABANI TASARIMI
+
+Veritabanı tasarımı ilişkisel bütünlük ve uzun vadeli genişleme gözetilerek yapılmalıdır.
+
+Temel tablolar ve kavramsal varlıklar:
+
+21.1. Kullanıcı sistemi
+
+- users
+- profiles
+- roles
+- permissions
+- user_roles
+- role_permissions
+- sessions
+- account_events
+
+21.2. Eser sistemi
+
+- works
+- work_versions
+- work_authors
+- categories
+- tags
+- work_tags
+- work_attachments
+- work_visibility
+
+21.3. Moderasyon
+
+- moderation_cases
+- moderation_assignments
+- moderation_decisions
+- moderation_notes
+- moderation_appeals
+
+21.4. Bilimsel hakemlik
+
+- review_requests
+- reviewer_assignments
+- reviewer_conflicts
+- review_reports
+- review_revisions
+- review_decisions
+
+21.5. Şikâyet sistemi
+
+- reports
+- report_evidence
+- report_decisions
+- copyright_claims
+
+21.6. Bildirimler
+
+- notifications
+- notification_preferences
+- notification_delivery_logs
+
+21.7. Sistem kayıtları
+
+- audit_logs
+- security_events
+- file_metadata
+- data_requests
+- retention_records
+
+Tablo adları ve alanlar uygulama sırasında kesinleştirilecektir.
+
+21.8. Veritabanı kuralları
+
+- Birincil anahtarlar kullanılmalıdır.
+- İlişkiler yabancı anahtarlarla korunmalıdır.
+- Uygun indeksler oluşturulmalıdır.
+- Gereksiz veri tekrarından kaçınılmalıdır.
+- Migration sistemi kullanılmalıdır.
+- Kritik işlemler transaction içinde yürütülmelidir.
+- Silme işlemleri ilişkili kayıtlar dikkate alınarak tasarlanmalıdır.
+- Yetki kontrolleri uygulama katmanında ve uygun durumlarda veritabanı katmanında uygulanmalıdır.
+
+21.9. Sürüm geçmişi
+
+Eser sürümleri ve moderasyon kararları birbirinden ayrılmalıdır.
+
+Bir eser güncellendiğinde önceki sürümün hangi tarihte ve kim tarafından değiştirildiği anlaşılabilmelidir.
+
+22. API VE UYGULAMA İLETİŞİMİ
+
+Ön yüz ile arka uç arasındaki iletişim belgelenmiş API üzerinden yapılmalıdır.
+
+API tasarım ilkeleri:
+
+- Tutarlı URL yapısı.
+- Standart HTTP yöntemleri.
+- Anlamlı HTTP durum kodları.
+- Doğrulanan giriş verileri.
+- Standart hata yanıtları.
+- Sayfalama.
+- Filtreleme.
+- Yetkilendirme.
+- Hız sınırlama.
+- Sürümleme gereksinimi.
+
+API belgeleri geliştiricilerin kullanabileceği biçimde hazırlanmalıdır.
+
+Kullanıcıdan gelen veriler güvenilir kabul edilmemelidir.
+
+İstemci tarafında yapılan doğrulamalar, sunucu tarafındaki doğrulamanın yerine geçmemelidir.
+
+23. GÜVENLİK STANDARTLARI
+
+Güvenlik, sonradan eklenecek bir özellik değil, mimarinin temel parçasıdır.
+
+23.1. Kimlik doğrulama
+
+- Parolalar güvenli parola özetleme algoritmalarıyla saklanmalıdır.
+- Parolalar açık metin olarak tutulmamalıdır.
+- Parola sıfırlama bağlantıları süreli ve tek kullanımlık olmalıdır.
+- Oturum kimlikleri güvenli biçimde yönetilmelidir.
+- Kritik işlemlerde yeniden kimlik doğrulama istenebilmelidir.
+- Yönetici hesaplarında çok faktörlü doğrulama kullanılmalıdır.
+
+23.2. Yetkilendirme
+
+- Her korumalı API isteğinde yetki kontrolü yapılmalıdır.
+- Kullanıcı başka bir kullanıcının özel verilerine erişememelidir.
+- Rol kontrolleri yalnızca ön yüzde yapılmamalıdır.
+- Nesne düzeyinde erişim kontrolleri uygulanmalıdır.
+- Yetki atlatma testleri yapılmalıdır.
+
+23.3. Yaygın saldırılara karşı koruma
+
+- SQL enjeksiyonu.
+- XSS.
+- CSRF.
+- SSRF.
+- Kimlik doğrulama atlatma.
+- Oturum ele geçirme.
+- Yetki yükseltme.
+- Dosya yükleme saldırıları.
+- Brute-force.
+- Spam.
+- DDoS ve trafik kötüye kullanımı.
+
+23.4. Gizli anahtarlar
+
+- API anahtarları kaynak koduna yazılmamalıdır.
+- Parolalar ve erişim anahtarları GitHub'a yüklenmemelidir.
+- Ortam değişkenleri kullanılmalıdır.
+- Üretim ve geliştirme ortamları ayrılmalıdır.
+- Anahtarlar gerektiğinde yenilenebilmelidir.
+
+23.5. Dosya güvenliği
+
+- Dosya türü kontrol edilmelidir.
+- Dosya boyutu sınırlandırılmalıdır.
+- Dosya adı güvenli biçimde oluşturulmalıdır.
+- Zararlı dosya yükleme riskleri değerlendirilmelidir.
+- Kullanıcı dosyaları çalıştırılabilir kod olarak sunulmamalıdır.
+- Özel dosyalar herkese açık URL üzerinden erişilebilir olmamalıdır.
+
+23.6. Güvenlik standardı
+
+Güvenlik kontrol listesi hazırlanırken OWASP Application Security Verification Standard 5.0.0 temel alınmalıdır.
+
+Uygulamanın risk düzeyine uygun güvenlik doğrulama seviyesi belirlenmeli ve test sonuçları kayıt altına alınmalıdır.
+
+24. KİŞİSEL VERİLERİN KORUNMASI VE GİZLİLİK
+
+SPINOZA, kişisel verileri yürürlükteki mevzuata uygun şekilde işlemelidir.
+
+Türkiye'de faaliyet gösterilmesi hâlinde 6698 sayılı Kişisel Verilerin Korunması Kanunu ve ilgili düzenlemeler dikkate alınmalıdır.
+
+24.1. Veri minimizasyonu
+
+Yalnızca hizmetin sunulması için gerekli kişisel veriler toplanmalıdır.
+
+Gereksiz kişisel veri toplanmamalıdır.
+
+Özel nitelikli kişisel veriler, hizmet için zorunlu ve hukuken uygun bir gerekçe bulunmadıkça talep edilmemelidir.
+
+24.2. Aydınlatma yükümlülüğü
+
+Kullanıcılara kişisel verilerinin:
+
+- Kim tarafından işlendiği.
+- Hangi amaçlarla işlendiği.
+- Hangi hukuki sebeplere dayandığı.
+- Kimlere aktarılabileceği.
+- Hangi yöntemlerle toplandığı.
+- İlgili kişi hakları.
+
+açık ve anlaşılır biçimde bildirilmelidir.
+
+Aydınlatma metni, genel bir gizlilik politikasıyla karıştırılmamalıdır.
+
+Aydınlatma yükümlülüğü ile açık rıza birbirinden ayrı ele alınmalıdır.
+
+24.3. Veri işleme
+
+Her veri kategorisi için:
+
+- Veri türü.
+- İşleme amacı.
+- Hukuki sebep.
+- Saklama süresi.
+- Erişim yetkisi.
+- Aktarım yapılan taraflar.
+
+belirlenmelidir.
+
+24.4. Kullanıcı hakları
+
+Kullanıcılar mevzuatın tanıdığı hakları kullanabilmelidir.
+
+Bunlar, ilgili koşullara bağlı olarak:
+
+- Verilerinin işlenip işlenmediğini öğrenme.
+- İşlenen veriler hakkında bilgi isteme.
+- Yanlış verilerin düzeltilmesini isteme.
+- Silme veya yok etme talebinde bulunma.
+- Aktarım yapılan tarafları öğrenme.
+- Kanunda öngörülen diğer hakları kullanma.
+
+haklarını içerir.
+
+24.5. Veri saklama ve silme
+
+Veriler süresiz saklanmamalıdır.
+
+Her veri kategorisi için saklama ve imha politikası oluşturulmalıdır.
+
+Hesap silme talepleri, yasal yükümlülükler ve gerekli güvenlik kayıtları dikkate alınarak değerlendirilmelidir.
+
+Yedeklerden silme işlemi için de tanımlı bir süre ve prosedür bulunmalıdır.
+
+24.6. Yurt dışına veri aktarımı
+
+Yurt dışında bulunan barındırma, veritabanı, e-posta, analiz veya diğer hizmetler kullanıldığında kişisel verilerin yurt dışına aktarılması ihtimali değerlendirilmelidir.
+
+Yurt dışına aktarım, KVKK'nın güncel 9. maddesi ve ilgili Kurul düzenlemelerine uygun hukuki mekanizma sağlanmadan başlatılmamalıdır.
+
+Bir hizmetin ücretsiz olması veya popüler olması, tek başına veri aktarımı bakımından hukuki uygunluk sağlamaz.
+
+24.7. Çerezler ve analiz
+
+- Zorunlu olmayan çerezler uygun hukuki koşullar sağlanmadan etkinleştirilmemelidir.
+- Kullanıcı tercihleri yönetilebilir olmalıdır.
+- Gereksiz takip sistemlerinden kaçınılmalıdır.
+- Analitik araçlar veri minimizasyonu ilkesiyle seçilmelidir.
+- Üçüncü taraf veri aktarımı açıklanmalıdır.
+
+24.8. Hukuki inceleme
+
+Kullanım koşulları, gizlilik politikası, aydınlatma metni, çerez politikası, telif politikası ve veri saklama prosedürleri yayına çıkmadan önce Türkiye'de ilgili alanda uzman bir hukukçu tarafından incelenmelidir.
+
+Bu proje belgesi tek başına hukuki danışmanlık veya mevzuata tam uyum garantisi değildir.
+
+25. DOSYA VE MEDYA YÖNETİMİ
+
+Desteklenebilecek dosyalar:
+
+- PDF.
+- Görsel dosyalar.
+- Metin belgeleri.
+- Bilimsel ekler.
+- İleride uygun biçimde diğer belge türleri.
+
+Dosya yükleme sisteminde:
+
+- Dosya boyutu sınırı.
+- Dosya türü kontrolü.
+- Güvenli dosya adı.
+- Dosya sahibi doğrulaması.
+- Erişim kontrolü.
+- Güvenli depolama.
+- Gerekli dosyalarda zararlı içerik taraması.
+
+bulunmalıdır.
+
+Dosyaların erişim düzeyi açıkça belirlenmelidir:
+
+- Herkese açık.
+- Yalnızca eser sahibi.
+- Yetkili moderatör.
+- Atanmış hakem.
+- Yönetici.
+
+Özel bilimsel dosyalar ve hakem belgeleri herkese açık dosya alanında tutulmamalıdır.
+
+26. PERFORMANS VE ÖLÇEKLENEBİLİRLİK
+
+26.1. Performans ilkeleri
+
+- Gereksiz büyük JavaScript paketlerinden kaçınılmalıdır.
+- Görseller optimize edilmelidir.
+- Sayfalama kullanılmalıdır.
+- Veritabanı sorguları optimize edilmelidir.
+- Gereksiz tekrar sorguları önlenmelidir.
+- Önbellekleme gerektiği yerde uygulanmalıdır.
+- Statik içerikler CDN üzerinden sunulabilmelidir.
+- Büyük işlemler arka plan görevlerine ayrılmalıdır.
+
+26.2. Önbellekleme
+
+Önbellek yalnızca doğruluk ve gizlilik sorunları oluşturmayacak veriler için kullanılmalıdır.
+
+Özel kullanıcı verileri yanlışlıkla ortak önbelleğe alınmamalıdır.
+
+Yayınlanmış içeriklerde güncelleme ve önbellek temizleme mekanizması bulunmalıdır.
+
+26.3. Arka plan görevleri
+
+Gelecekte aşağıdaki işlemler arka plan görevleri olarak yürütülebilir:
+
+- E-posta gönderimi.
+- Bildirim dağıtımı.
+- Görsel işleme.
+- Dosya tarama.
+- Arama indeksleme.
+- Büyük raporların oluşturulması.
+- Eski verilerin saklama politikasına göre temizlenmesi.
+
+26.4. Yük testleri
+
+Yayına çıkmadan önce farklı kullanıcı ve trafik senaryoları test edilmelidir.
+
+Testler en azından şunları kapsamalıdır:
+
+- Normal kullanım.
+- Ani trafik artışı.
+- Yoğun arama.
+- Çok sayıda eşzamanlı okuma.
+- Eser gönderim yoğunluğu.
+- Dosya yükleme.
+- Veritabanı yoğunluğu.
+
+Sonuçlar raporlanmalı ve darboğazlar giderilmelidir.
+
+27. TEST VE KALİTE GÜVENCESİ
 
 Her önemli özellik test edilmelidir.
 
-Test türleri:
+27.1. Birim testleri
 
-- Birim testleri.
-- Entegrasyon testleri.
-- Uçtan uca testler.
-- Güvenlik testleri.
-- Mobil uyumluluk testleri.
-- Erişilebilirlik testleri.
-- Performans testleri.
+Bağımsız işlevler ve iş kuralları test edilmelidir.
 
-Özellikle yetkisiz yayın, yetkisiz erişim ve rol atlatma senaryoları test edilmelidir.
+27.2. Entegrasyon testleri
 
-19. GELİŞTİRME YOL HARİTASI
-
-Aşama 1 — Mevcut sistemin incelenmesi
-
-- GitHub deposunun incelenmesi.
-- Dosya yapısının anlaşılması.
-- Kullanılan teknolojilerin tespiti.
-- Çalışan uygulamanın test edilmesi.
-
-Aşama 2 — Temel altyapı
-
-- Veritabanı.
-- Kullanıcı sistemi.
+- API ve veritabanı.
 - Kimlik doğrulama.
 - Yetkilendirme.
-- Ana tasarım sistemi.
+- Moderasyon.
+- Hakemlik.
+- Dosya yönetimi.
 
-Aşama 3 — Yayın sistemi
+birlikte test edilmelidir.
 
-- Edebiyat modülü.
-- Bilim modülü.
-- Eser editörü.
-- Taslak sistemi.
+27.3. Uçtan uca testler
 
-Aşama 4 — Moderasyon ve hakemlik
+Kullanıcının gerçek kullanım akışları test edilmelidir.
 
-- Moderatör paneli.
-- Yayın onayı.
-- Hakemlik modülü.
-- Bildirimler.
+Örnek:
 
-Aşama 5 — Keşif ve kullanıcı deneyimi
+1. Kullanıcı kayıt olur.
+2. E-postasını doğrular.
+3. Giriş yapar.
+4. Eser oluşturur.
+5. Eseri gönderir.
+6. Moderatör inceleme yapar.
+7. Eser onaylanır.
+8. Eser yayımlanır.
+9. Kullanıcı eseri görüntüler.
 
-- Arama.
-- Filtreleme.
-- Profil sayfaları.
+Bilimsel yayın ve hakemlik akışı da ayrıca test edilmelidir.
+
+27.4. Güvenlik testleri
+
+- Yetkisiz erişim.
+- Yetki yükseltme.
+- Başka kullanıcının eserine erişim.
+- Özel dosyaya erişim.
+- Oturum güvenliği.
+- Parola sıfırlama.
+- Dosya yükleme.
+- API kötüye kullanımı.
+
+test edilmelidir.
+
+27.5. Mobil ve tarayıcı testleri
+
+Farklı ekran boyutlarında ve yaygın tarayıcılarda test yapılmalıdır.
+
+27.6. Erişilebilirlik testleri
+
+Otomatik kontrollerin yanı sıra klavye ve ekran okuyucu ile manuel kontroller de yapılmalıdır.
+
+27.7. Test politikası
+
+Kritik güvenlik ve yetkilendirme testleri başarısızken sürüm yayımlanmamalıdır.
+
+28. HATA YÖNETİMİ, İZLEME VE KAYIT SİSTEMİ
+
+Sistem hataları yönetilebilir ve izlenebilir olmalıdır.
+
+Kayıt türleri:
+
+- Uygulama hataları.
+- API hataları.
+- Kimlik doğrulama olayları.
+- Yetkisiz erişim denemeleri.
+- Yönetici işlemleri.
+- Moderasyon işlemleri.
+- Kritik veritabanı hataları.
+- Dosya yükleme hataları.
+
+Kayıtlara parola, erişim anahtarı veya gereksiz kişisel veri yazılmamalıdır.
+
+Kullanıcıya teknik ayrıntılar içeren hata mesajları gösterilmemelidir.
+
+Hata mesajları anlaşılır olmalı ve mümkünse kullanıcıya çözüm yolu sunmalıdır.
+
+29. YEDEKLEME VE FELAKET KURTARMA
+
+Yedekleme sistemi kurulmalıdır.
+
+Yedeklenecek veriler:
+
+- Veritabanı.
+- Eser içerikleri.
+- Kullanıcı dosyaları.
+- Gerekli sistem yapılandırmaları.
+- Kritik uygulama verileri.
+
+Yedekler üretim sisteminden ayrı ve güvenli bir yerde tutulmalıdır.
+
+Yedekleme sıklığı veri kaybı riskine göre belirlenmelidir.
+
+Yedeklerin gerçekten geri yüklenebildiği düzenli olarak test edilmelidir.
+
+Sadece yedek almak yeterli değildir; geri yükleme prosedürü de bulunmalıdır.
+
+Kritik sistemler için hedeflenen veri kaybı süresi (RPO) ve kurtarma süresi (RTO) belirlenmelidir.
+
+30. YAYINLAMA VE DAĞITIM
+
+Geliştirme, test ve üretim ortamları birbirinden ayrılmalıdır.
+
+30.1. Geliştirme ortamı
+
+Yeni özellikler burada geliştirilir.
+
+30.2. Test ortamı
+
+Kodun ve özelliklerin güvenliği, işlevselliği ve uyumluluğu burada kontrol edilir.
+
+30.3. Üretim ortamı
+
+Kullanıcıların eriştiği gerçek platformdur.
+
+Üretim ortamına test edilmemiş kod doğrudan aktarılmamalıdır.
+
+30.4. Sürüm yönetimi
+
+- Git kullanılmalıdır.
+- Anlamlı commit mesajları yazılmalıdır.
+- Önemli değişiklikler incelenmelidir.
+- Üretim sürümleri etiketlenebilmelidir.
+- Geri alma prosedürü bulunmalıdır.
+- Gizli bilgiler depoya eklenmemelidir.
+
+30.5. Otomatik dağıtım
+
+Uygun aşamada CI/CD sistemi kurulmalıdır.
+
+Otomatik kontroller:
+
+- Kod derleme.
+- Tip kontrolü.
+- Lint.
+- Birim testleri.
+- Entegrasyon testleri.
+- Güvenlik kontrolleri.
+
+başarılı olmadan üretim dağıtımı yapılmamalıdır.
+
+31. SIFIR BÜTÇE STRATEJİSİ VE SÜRDÜRÜLEBİLİRLİK
+
+31.1. Başlangıç yaklaşımı
+
+SPINOZA mümkün olduğunca ücretsiz ve açık kaynak teknolojilerle geliştirilecektir.
+
+Ancak ücretsiz hizmetlerin sınırları dikkate alınmalıdır.
+
+Ücretsiz planlar:
+
+- Trafik sınırı.
+- Depolama sınırı.
+- İşlem gücü sınırı.
+- Proje duraklatma.
+- Yedekleme kısıtlaması.
+- Destek kısıtlaması.
+- Hizmet koşullarının değişmesi.
+
+gibi riskler taşıyabilir.
+
+31.2. Ücretsiz hizmet seçimi
+
+Her hizmet için şu bilgiler incelenmelidir:
+
+- Ücretsiz kullanım koşulları.
+- Kullanım limitleri.
+- Veri konumu.
+- Gizlilik koşulları.
+- Veri aktarım hükümleri.
+- Yedekleme imkânı.
+- Üretim kullanımına uygunluk.
+- Sağlayıcıdan ayrılma imkânı.
+
+31.3. Maliyet yönetimi
+
+Başlangıçta gereksiz ücretli servislerden kaçınılmalıdır.
+
+Ancak güvenlik, yedekleme veya veri bütünlüğü için gerekli bir hizmet sırf ücretsiz olmadığı için otomatik olarak elenmemelidir.
+
+31.4. Gerçekçi üretim yaklaşımı
+
+Sıfır bütçeyle prototip ve erken beta geliştirmek mümkündür.
+
+Bununla birlikte, kesintisiz üretim hizmeti, düzenli yedekleme, güvenilir e-posta dağıtımı ve artan trafik için zaman içinde maliyet oluşabilir.
+
+SPINOZA'nın uzun vadeli üretim ortamı, gerçek kullanım ve maliyet ölçümleri doğrultusunda planlanmalıdır.
+
+Kullanıcılara ücretsiz hizmetin kesintisiz veya sınırsız olduğu yönünde yanlış vaat verilmemelidir.
+
+32. GELİŞTİRME YOL HARİTASI
+
+Geliştirme aşamaları birbirini tamamlayacak şekilde yürütülmelidir.
+
+Aşama 1 — Proje şartnamesinin tamamlanması
+
+- Ana belgenin tamamlanması.
+- Temel kararların netleştirilmesi.
+- Gereksinimlerin kontrolü.
+- Teknik risklerin belirlenmesi.
+- Veri ve güvenlik yaklaşımının belirlenmesi.
+
+Aşama 2 — Teknik temel
+
+- GitHub depo düzeni.
+- Uygulama iskeleti.
+- React ve TypeScript kurulumu.
+- Vite yapılandırması.
+- Tailwind CSS.
+- Yönlendirme.
+- Render ve SEO prototipi.
+- Ortam yapılandırması.
+
+Aşama 3 — Tasarım sistemi
+
+- Logo.
+- Renk sistemi.
+- Tipografi.
+- Butonlar.
+- Formlar.
+- Kartlar.
+- Menü ve gezinme.
+- Responsive tasarım.
+- Açık ve koyu tema.
+
+Aşama 4 — Temel platform
+
+- Ana sayfa.
+- Edebiyat sayfaları.
+- Bilim sayfaları.
+- Felsefe ve düşünce sayfaları.
+- Arama arayüzü.
 - İçerik sayfaları.
 
-Aşama 6 — Güvenlik ve yayına hazırlık
+Aşama 5 — Kullanıcı sistemi
 
-- Güvenlik kontrolleri.
-- Testler.
+- Kayıt.
+- Giriş.
+- E-posta doğrulama.
+- Parola sıfırlama.
+- Profil.
+- Oturum yönetimi.
+- Rol ve yetki sistemi.
+
+Aşama 6 — Yayın altyapısı
+
+- Eser oluşturma.
+- Taslak sistemi.
+- Eser sürümleri.
+- Bilimsel çalışma oluşturma.
+- Kaynakça.
+- Dosya yükleme.
+- Yayın başvurusu.
+
+Aşama 7 — Moderasyon
+
+- Moderatör paneli.
+- Başvuru kuyruğu.
+- İnceleme sistemi.
+- Karar mekanizması.
+- Gerekçe sistemi.
+- İtiraz sistemi.
+- İşlem geçmişi.
+
+Aşama 8 — Akademik hakemlik
+
+- Hakem profili.
+- Hakem daveti.
+- Atama sistemi.
+- Çıkar çatışması kontrolü.
+- Rapor sistemi.
+- Revizyon.
+- Hakemlik geçmişi.
+
+Aşama 9 — Topluluk ve keşif
+
+- Gelişmiş arama.
+- Filtreleme.
+- Etiketler.
+- Yorumlar.
+- Beğeniler.
+- Okuma listeleri.
+- Bildirimler.
+
+Aşama 10 — Güvenlik ve kalite
+
+- Güvenlik testleri.
+- Erişilebilirlik.
 - Performans.
 - Yedekleme.
-- Beta yayın.
+- Yük testleri.
+- Hata izleme.
+- Hukuki metinlerin kontrolü.
 
-Aşama 7 — Büyüme
+Aşama 11 — Kapalı beta
 
-- Yeni özellikler.
-- Ölçeklendirme.
-- Topluluk araçları.
+Sınırlı kullanıcı grubuyla test yapılmalıdır.
+
+Geri bildirimler toplanmalı, hatalar giderilmeli ve sistemin gerçek kullanım davranışı ölçülmelidir.
+
+Aşama 12 — Genel yayın
+
+Yayın şartları tamamlandıktan sonra platform genel kullanıma açılabilir.
+
+Aşama 13 — Büyüme
+
+- Performans iyileştirmeleri.
+- Yeni içerik türleri.
+- Gelişmiş arama.
 - Çok dillilik.
-- Gelişmiş analitik.
+- Topluluk araçları.
+- Ek güvenlik önlemleri.
+- Sürdürülebilir gelir seçenekleri.
 
-20. GELİŞTİRME KURALLARI
+33. PROJE GELİŞTİRME VE KODLAMA KURALLARI
 
 1. Çalışan kod gereksiz yere silinmemelidir.
-2. Her değişiklik test edilmelidir.
-3. Güvenlikten ödün verilmemelidir.
-4. Kullanıcı verileri korunmalıdır.
-5. Gizli bilgiler GitHub'a yüklenmemelidir.
-6. Kod düzenli ve sürdürülebilir olmalıdır.
-7. Teknoloji kararları gerekçelendirilmelidir.
-8. Belirsiz kararlar kesinleşmiş gibi sunulmamalıdır.
-9. Gereksiz belge çoğaltılmamalıdır.
-10. Ana proje belgesi güncel tutulmalıdır.
+2. Mevcut dosyalar incelenmeden üzerine yazılmamalıdır.
+3. Her özellik belirli bir gereksinime dayanmalıdır.
+4. Güvenlikten ödün verilmemelidir.
+5. Kullanıcı verileri korunmalıdır.
+6. Gizli anahtarlar GitHub'a yüklenmemelidir.
+7. Kod düzenli ve sürdürülebilir olmalıdır.
+8. Tekrarlanan kod mümkün olduğunca ortak bileşenlere ayrılmalıdır.
+9. İş kuralları arayüz koduna gömülmemelidir.
+10. Yetki kontrolleri sunucu tarafında yapılmalıdır.
+11. Veritabanı değişiklikleri migration ile yönetilmelidir.
+12. Her önemli özellik test edilmelidir.
+13. Hatalar gizlenmemeli ve izlenebilir olmalıdır.
+14. Kullanıcıya anlaşılır hata mesajları verilmelidir.
+15. Teknoloji kararları gerekçelendirilmelidir.
+16. Ücretsiz servislerin sınırları kontrol edilmelidir.
+17. Gereksiz mikroservis mimarisi kullanılmamalıdır.
+18. Erişilebilirlik göz ardı edilmemelidir.
+19. Mobil deneyim öncelikli olarak test edilmelidir.
+20. Kod değişiklikleri mümkün olduğunca küçük ve denetlenebilir olmalıdır.
+21. Üretim verileri test amacıyla kontrolsüz kullanılmamalıdır.
+22. Gerçek kullanıcı verileri örnek kod veya test dosyalarına eklenmemelidir.
+23. Her sürümün geri alınabilirliği düşünülmelidir.
+24. Ana proje belgesi güncel tutulmalıdır.
+25. Gereksiz belge çoğaltılmamalıdır.
 
-21. AÇIK KARARLAR
+34. YAYINA ÇIKIŞ ŞARTLARI
 
-Henüz kesinleştirilmemiş konular:
+SPINOZA, yalnızca ana sayfanın açılmasıyla yayına hazır kabul edilmeyecektir.
 
-- Veritabanı tercihi.
-- Backend teknolojisi.
-- Frontend teknolojisi.
-- Hosting sağlayıcısı.
-- Dosya depolama yöntemi.
-- E-posta servisi.
-- Hakem anonimliği.
-- Moderasyon itiraz süreleri.
-- Veri saklama süreleri.
-- Gelecekteki gelir modeli.
+Aşağıdaki koşullar yerine getirilmelidir.
 
-Bu kararlar mevcut kod tabanı, maliyet, güvenlik ve ihtiyaçlar incelendikten sonra verilecektir.
+34.1. İşlevsel şartlar
 
----
+- Kayıt ve giriş çalışmalıdır.
+- E-posta doğrulaması çalışmalıdır.
+- Profil sistemi çalışmalıdır.
+- Eser taslağı kaydedilebilmelidir.
+- Yayın başvurusu yapılabilmelidir.
+- Moderatör karar verebilmelidir.
+- Onaysız eser herkese açık olmamalıdır.
+- Bilimsel yayın akışı çalışmalıdır.
+- Hakemlik sistemi, etkinleştirildiğinde doğru yetkilerle çalışmalıdır.
+- Arama yalnızca erişilebilir içerikleri göstermelidir.
 
-PROJE SAHİPLİĞİ
+34.2. Güvenlik şartları
+
+- Yetkisiz erişim testleri başarılı olmalıdır.
+- Rol atlatma açıkları giderilmelidir.
+- Özel dosyalara yetkisiz erişim engellenmelidir.
+- Yönetici hesapları korunmalıdır.
+- Gizli anahtarlar güvenli tutulmalıdır.
+- Yedekler güvenli olmalıdır.
+
+34.3. Hukuki şartlar
+
+- Kullanım koşulları hazırlanmalıdır.
+- Gizlilik ve aydınlatma metinleri hazırlanmalıdır.
+- Telif politikası yayımlanmalıdır.
+- Şikâyet ve itiraz süreçleri açıklanmalıdır.
+- Veri saklama ve silme prosedürleri oluşturulmalıdır.
+- Gerekli hukuki incelemeler tamamlanmalıdır.
+
+34.4. Teknik şartlar
+
+- Üretim derlemesi başarılı olmalıdır.
+- Temel testler geçmelidir.
+- Hata izleme kurulmalıdır.
+- Yedekleme çalışmalıdır.
+- Geri yükleme testi yapılmalıdır.
+- Mobil ve masaüstü kontrolleri tamamlanmalıdır.
+- Performans testleri raporlanmalıdır.
+
+Bu şartlar tamamlanmadan genel yayına çıkılmamalıdır.
+
+35. GELECEKTE DEĞERLENDİRİLECEK ÖZELLİKLER
+
+Aşağıdaki özellikler ilk sürüm için zorunlu değildir:
+
+- Çok dilli platform.
+- Gelişmiş bilimsel atıf sistemi.
+- DOI entegrasyonu.
+- Akademik profil entegrasyonları.
+- Gelişmiş istatistikler.
+- Okuma listelerinin paylaşılması.
+- Kitap ve e-kitap altyapısı.
+- Gelişmiş editör.
+- Matematiksel formül editörü.
+- Bilimsel çizim ve grafik araçları.
+- Gelişmiş topluluk sistemi.
+- Mobil uygulama.
+- PWA desteği.
+- Gelişmiş öneri sistemi.
+- Kurumsal hesaplar.
+- Üniversite ve araştırma kurumu iş birlikleri.
+- Gönüllü editör ve hakem ağı.
+
+Bu özellikler temel platform güvenli ve kararlı çalıştıktan sonra değerlendirilmelidir.
+
+36. AÇIK KARARLAR VE DEĞİŞİKLİK YÖNETİMİ
+
+Bu belge, projenin temel gereksinimlerini tanımlar. Uygulama sırasında bazı teknik ve operasyonel ayrıntılar prototip ve test sonuçlarına göre kesinleştirilecektir.
+
+Kesinleştirilmesi gereken başlıklar:
+
+1. Nihai barındırma sağlayıcısı.
+2. Veritabanı barındırma hizmeti.
+3. Dosya depolama sağlayıcısı.
+4. E-posta dağıtım hizmeti.
+5. Sunucu tarafı render çözümü.
+6. Hakemlikte kullanılacak anonimlik modeli.
+7. Moderasyon itiraz süreleri.
+8. İçerik saklama süreleri.
+9. Hesap silme prosedürünün ayrıntıları.
+10. Kullanıcı yaş politikası.
+11. Yorum ve sosyal etkileşim özelliklerinin ilk sürüm kapsamı.
+12. Gelecekteki gelir modeli.
+
+Bu kararlar verilmeden kesinleşmiş gibi sunulmamalıdır.
+
+36.1. Değişiklik yönetimi
+
+Ana gereksinimlerde yapılacak değişiklikler:
+
+- Gerekçelendirilmelidir.
+- Mevcut özelliklere etkisi incelenmelidir.
+- Güvenlik ve gizlilik etkisi değerlendirilmelidir.
+- Gerekirse test planı güncellenmelidir.
+- Ana belge sürümü artırılarak kaydedilmelidir.
+
+36.2. Belge yönetimi
+
+Bu dosya SPINOZA'nın ana proje belgesidir.
+
+Dosya adı:
+
+"MASTER_DOCUMENT.md"
+
+Bu belge dışında aynı bilgileri tekrar eden çok sayıda ana belge oluşturulmamalıdır.
+
+Gerektiğinde teknik dokümantasyon, API belgeleri ve geliştirici kılavuzları ayrı dosyalar olarak eklenebilir; ancak ana gereksinimlerin tek referans noktası bu belge olmalıdır.
+
+37. PROJE SAHİPLİĞİ VE SON HÜKÜMLER
 
 SPINOZA'nın kurucusu ve proje sahibi Reginald Rodion Özsoy'dur.
 
-Bu sahiplik beyanı, platform kullanıcılarının kendi eserleri üzerindeki telif haklarını değiştirmez.
+Projenin adı, marka kimliği, tasarım sistemi, kaynak kodu ve proje yönetimiyle ilgili haklar yürürlükteki hukuk ve ilgili hak sahipliği koşulları çerçevesinde değerlendirilir.
+
+Bu sahiplik beyanı, platform kullanıcılarının kendi eserleri üzerindeki telif haklarını devralmaz veya değiştirmez.
+
+SPINOZA'nın temel amacı, kullanıcıların edebî, bilimsel ve düşünsel üretimlerini güvenli, nitelikli ve profesyonel bir ortamda paylaşabilmelerini sağlamaktır.
+
+Platformun bütün teknik ve idari kararları bu ana ilkelerle uyumlu olmalıdır.
 
 SPINOZA — Bilginin ve düşüncenin özgür alanı.
+
+38. TEKNİK VE HUKUKİ REFERANSLAR
+
+Bu proje belgesi hazırlanırken aşağıdaki resmî ve teknik kaynaklar esas alınmıştır. Geliştirme sırasında güncel sürümleri ve değişiklikleri yeniden kontrol edilmelidir.
+
+Kişisel veriler ve hukuk
+
+- KVKK — 6698 sayılı Kişisel Verilerin Korunması Kanunu: https://www.kvkk.gov.tr/
+- KVKK Aydınlatma Yükümlülüğü: https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-
+- KVKK Veri Güvenliği Yükümlülükleri: https://www.kvkk.gov.tr/Icerik/2040/Veri-Guvenligine-Iliskin-Yukumlulukler
+- KVKK Yurt Dışına Aktarım: https://www.kvkk.gov.tr/Icerik/2053/Yurtdisina-Aktarim
+- 5846 sayılı Fikir ve Sanat Eserleri Kanunu: https://mevzuat.adalet.gov.tr/mevzuat/104458
+- Kültür ve Turizm Bakanlığı Telif Hakları: https://telifhaklari.ktb.gov.tr/
+
+Güvenlik
+
+- OWASP Application Security Verification Standard: https://asvs.owasp.org/
+- OWASP Web Security: https://owasp.org/
+
+Erişilebilirlik
+
+- W3C WCAG 2.2: https://www.w3.org/TR/wcag/
+
+Teknolojiler
+
+- React: https://react.dev/
+- React ve TypeScript: https://react.dev/learn/typescript
+- Vite: https://vite.dev/
+- Tailwind CSS: https://tailwindcss.com/
+- PostgreSQL: https://www.postgresql.org/docs/
+
+---
+
+BELGE SONU
+
+SPINOZA — MASTER PROJECT DOCUMENT 2.0
