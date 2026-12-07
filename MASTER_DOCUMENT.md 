@@ -1,0 +1,437 @@
+SPINOZA — MASTER DOCUMENT
+
+Kurucu ve proje sahibi: Reginald Rodion Özsoy
+Proje adı: SPINOZA
+Slogan: Bilginin ve düşüncenin özgür alanı.
+Belge sürümü: 1.0
+Tarih: 7 Aralık 2026
+
+---
+
+1. PROJENİN TANIMI
+
+SPINOZA; edebiyat, bilim ve düşünce üretimini, paylaşımını ve keşfini bir araya getiren bağımsız bir dijital yayın platformudur.
+
+Platformun amacı, insanların eserlerini yayımlayabileceği, bilimsel çalışmalarını paylaşabileceği ve farklı düşünceleri keşfedebileceği profesyonel bir dijital ortam oluşturmaktır.
+
+Temel ilkeler:
+
+- Özgür düşünce.
+- Bilimsel yaklaşım.
+- Edebî üretim.
+- Fikrî mülkiyet haklarının korunması.
+- Şeffaf yönetim.
+- Güvenlik ve mahremiyet.
+- Erişilebilirlik.
+- Sürdürülebilirlik.
+
+2. PROJENİN HEDEFLERİ
+
+- Başlangıçta sıfır bütçeyle geliştirme.
+- Profesyonel kullanıcı deneyimi.
+- 10.000+ kullanıcıyı destekleyebilecek mimari.
+- Mobil ve masaüstü uyumluluğu.
+- Uzun vadeli sürdürülebilirlik.
+- Güvenli ve ölçeklenebilir altyapı.
+
+10.000 kullanıcı hedefi tasarım hedefidir; gerçek kapasite yük testleriyle doğrulanmalıdır.
+
+3. ANA PLATFORM BÖLÜMLERİ
+
+1. Ana sayfa
+2. Edebiyat
+3. Bilim
+4. Felsefe ve düşünce
+5. Makaleler
+6. Kitaplar
+7. Şiirler
+8. Öyküler
+9. Romanlar
+10. Denemeler
+11. Kullanıcı profilleri
+12. Arama ve keşif
+13. Moderasyon sistemi
+14. Akademik hakemlik
+15. Yönetim paneli
+16. Bildirim merkezi
+17. Kullanıcı ayarları
+18. Hakkında ve iletişim
+
+4. KULLANICI SİSTEMİ
+
+Kullanıcılar:
+
+- Kayıt olabilir.
+- Giriş yapabilir.
+- Profil oluşturabilir.
+- Profil fotoğrafı ekleyebilir.
+- Biyografi yazabilir.
+- Eser yayımlamak için başvurabilir.
+- Taslak oluşturabilir.
+- Eserlerini düzenleyebilir.
+- Yayın durumlarını takip edebilir.
+- Hesaplarını yönetebilir.
+
+Kullanıcı rolleri:
+
+- Ziyaretçi
+- Üye
+- Yazar
+- Araştırmacı
+- Moderatör
+- Akademik hakem
+- Yönetici
+- Sistem yöneticisi
+
+Yetkiler sunucu tarafında doğrulanmalıdır.
+
+5. EDEBİYAT YAYIN SİSTEMİ
+
+Desteklenecek eser türleri:
+
+- Şiir
+- Öykü
+- Roman
+- Deneme
+- Eleştiri
+- Günlük
+- Diğer edebî çalışmalar
+
+Zorunlu yayın kuralı:
+
+Bütün edebî eserler yayımlanmadan önce moderatör onayından geçmelidir.
+
+Yayın akışı:
+
+1. Kullanıcı eser oluşturur.
+2. Taslak kaydedilir.
+3. Kullanıcı yayımlanmak üzere gönderir.
+4. Moderatör incelemesi başlar.
+5. Onaylanırsa yayımlanır.
+6. Reddedilirse gerekçe kullanıcıya bildirilir.
+7. Düzeltme istenirse yeniden gönderilebilir.
+
+6. BİLİMSEL YAYIN SİSTEMİ
+
+Bilimsel içerikler:
+
+- Araştırma makaleleri
+- Bilimsel incelemeler
+- Teknik raporlar
+- Akademik yazılar
+- Bilimsel değerlendirmeler
+
+Zorunlu kural:
+
+Bütün bilimsel yayınlar moderatör onayından geçmelidir.
+
+Akademik hakemlik sistemi isteğe bağlı olacaktır.
+
+Yazar isterse çalışmasını ayrıca akademik hakem değerlendirmesine gönderebilir.
+
+Hakemlik ve moderasyon birbirinden ayrı süreçlerdir.
+
+Akademik hakemlik aşamaları:
+
+1. Hakemlik talebi.
+2. Hakem atanması.
+3. Çıkar çatışması kontrolü.
+4. Bilimsel değerlendirme.
+5. Hakem raporu.
+6. Gerekirse revizyon.
+7. Nihai moderatör kararı.
+
+Hakemlerin kimliklerinin açıklanması ve raporların paylaşılması ayrıca belirlenecek gizlilik politikasına bağlıdır.
+
+7. TELİF HAKLARI
+
+SPINOZA, kullanıcıların eserlerinin mülkiyetini devralmaz.
+
+- Eserin telif hakkı yazara aittir.
+- Kullanıcı kendi eserini düzenleyebilir.
+- Kullanıcı eserini geri çekebilir.
+- Platform yalnızca hizmeti sunmak için gerekli sınırlı kullanım iznine sahip olur.
+- Kullanıcıların eserleri izinsiz başka amaçlarla kullanılamaz.
+- Açık lisanslar kullanıcı tercihiyle uygulanır.
+
+Kullanım koşulları ve telif politikası yayımdan önce hukukî incelemeden geçirilmelidir.
+
+8. MODERASYON SİSTEMİ
+
+Moderatörler:
+
+- İçerikleri inceleyebilir.
+- Yayınları onaylayabilir.
+- Yayınları reddedebilir.
+- Düzeltme isteyebilir.
+- Şikâyetleri değerlendirebilir.
+- Gerekçeli karar verebilir.
+
+Her moderasyon işlemi kayıt altına alınmalıdır.
+
+Kullanıcılar kendi gönderilerinin durumunu görebilmelidir.
+
+Moderasyon kararlarına itiraz mekanizması geliştirilmelidir.
+
+9. AKADEMİK HAKEMLİK
+
+Hakemler yalnızca kendilerine atanmış bilimsel çalışmalara erişebilmelidir.
+
+Sistem:
+
+- Hakem daveti
+- Hakem kabulü
+- Çalışma değerlendirmesi
+- Değerlendirme raporu
+- Revizyon talebi
+- Nihai karar
+
+özelliklerini desteklemelidir.
+
+Hakem raporları yetkisiz kullanıcılara gösterilmemelidir.
+
+10. VERİTABANI MİMARİSİ
+
+Kavramsal veri varlıkları:
+
+- Users
+- Profiles
+- Roles
+- Permissions
+- UserRoles
+- Works
+- WorkVersions
+- Categories
+- Tags
+- WorkTags
+- ModerationCases
+- ReviewRequests
+- ReviewerAssignments
+- ReviewReports
+- Notifications
+- Reports
+- AuditLogs
+- Sessions
+
+Veritabanı ilişkileri, indeksler, yedekleme ve migration sistemi düzenli tasarlanmalıdır.
+
+Teknoloji seçimi mevcut kod tabanı incelendikten sonra kesinleştirilmelidir.
+
+11. GÜVENLİK
+
+Zorunlu güvenlik ilkeleri:
+
+- Güvenli parola özetleme.
+- Güvenli oturum yönetimi.
+- Sunucu tarafı yetkilendirme.
+- SQL enjeksiyonu koruması.
+- XSS ve CSRF koruması.
+- Hız sınırlama.
+- Güvenli dosya yükleme.
+- E-posta doğrulama.
+- Parola sıfırlama.
+- Yönetici hesaplarının korunması.
+- Gizli anahtarların kaynak koddan ayrı tutulması.
+- Güvenlik kayıtları.
+- Düzenli bağımlılık güncellemeleri.
+
+12. GİZLİLİK
+
+- Gereksiz kişisel veri toplanmamalıdır.
+- Kullanıcı verileri korunmalıdır.
+- Kullanıcıya veri yönetimi seçenekleri sunulmalıdır.
+- Üçüncü taraf hizmetlerle veri paylaşımı açıklanmalıdır.
+- KVKK ve uygulanabilir diğer mevzuata uyulmalıdır.
+- Veri saklama ve silme politikaları oluşturulmalıdır.
+
+13. TASARIM STANDARTLARI
+
+SPINOZA amatör bir blog görünümünde olmamalıdır.
+
+Tasarım hedefleri:
+
+- Profesyonel görünüm.
+- Modern tipografi.
+- Tutarlı renk paleti.
+- Özenli ikonografi.
+- Mobil uyumluluk.
+- Masaüstü uyumluluk.
+- Hızlı yüklenme.
+- Okuma deneyimine uygun düzen.
+- Erişilebilirlik.
+- Tutarlı animasyonlar.
+- Kullanıcı dostu gezinme.
+
+Bütün sayfalarda ortak tasarım sistemi kullanılmalıdır.
+
+14. ARAMA VE KEŞİF
+
+Kullanıcılar:
+
+- Eser başlığıyla arama yapabilmeli.
+- Yazar adına göre arama yapabilmeli.
+- Kategorileri filtreleyebilmeli.
+- Etiketleri kullanabilmeli.
+- Bilimsel ve edebî içerikleri ayırabilmeli.
+
+Yalnızca yayımlanmış ve görünür içerikler herkese açık arama sonuçlarında bulunmalıdır.
+
+15. BİLDİRİM SİSTEMİ
+
+Bildirimler:
+
+- Kayıt ve hesap bildirimleri.
+- Eser gönderim bildirimi.
+- Moderasyon sonucu.
+- Düzeltme talebi.
+- Hakemlik süreci.
+- Güvenlik bildirimleri.
+
+Kullanıcılar uygun bildirim tercihlerini yönetebilmelidir.
+
+16. TEKNİK MİMARİ
+
+Mimari aşağıdaki özellikleri desteklemelidir:
+
+- Modüler yapı.
+- Güvenli API.
+- Veritabanı katmanı.
+- Kimlik doğrulama.
+- Rol tabanlı yetkilendirme.
+- Dosya depolama.
+- Önbellekleme ihtiyacına uygun altyapı.
+- Hata yönetimi.
+- Loglama.
+- Yedekleme.
+- Otomatik test.
+
+İlk aşamada gereksiz mikroservis karmaşıklığından kaçınılmalıdır.
+
+Mevcut depo incelenmeden framework veya hosting sağlayıcısı kesinleştirilmemelidir.
+
+17. PERFORMANS VE ÖLÇEKLENEBİLİRLİK
+
+10.000+ kullanıcı hedefi doğrultusunda:
+
+- Veritabanı indeksleri.
+- Sayfalama.
+- Görsel optimizasyonu.
+- Önbellek.
+- Arka plan görevleri.
+- Yük testleri.
+- Hata izleme.
+- Performans ölçümü.
+
+uygulanmalıdır.
+
+Sistemin gerçek kapasitesi ölçüm sonuçlarıyla belirlenmelidir.
+
+18. TEST VE KALİTE GÜVENCESİ
+
+Her önemli özellik test edilmelidir.
+
+Test türleri:
+
+- Birim testleri.
+- Entegrasyon testleri.
+- Uçtan uca testler.
+- Güvenlik testleri.
+- Mobil uyumluluk testleri.
+- Erişilebilirlik testleri.
+- Performans testleri.
+
+Özellikle yetkisiz yayın, yetkisiz erişim ve rol atlatma senaryoları test edilmelidir.
+
+19. GELİŞTİRME YOL HARİTASI
+
+Aşama 1 — Mevcut sistemin incelenmesi
+
+- GitHub deposunun incelenmesi.
+- Dosya yapısının anlaşılması.
+- Kullanılan teknolojilerin tespiti.
+- Çalışan uygulamanın test edilmesi.
+
+Aşama 2 — Temel altyapı
+
+- Veritabanı.
+- Kullanıcı sistemi.
+- Kimlik doğrulama.
+- Yetkilendirme.
+- Ana tasarım sistemi.
+
+Aşama 3 — Yayın sistemi
+
+- Edebiyat modülü.
+- Bilim modülü.
+- Eser editörü.
+- Taslak sistemi.
+
+Aşama 4 — Moderasyon ve hakemlik
+
+- Moderatör paneli.
+- Yayın onayı.
+- Hakemlik modülü.
+- Bildirimler.
+
+Aşama 5 — Keşif ve kullanıcı deneyimi
+
+- Arama.
+- Filtreleme.
+- Profil sayfaları.
+- İçerik sayfaları.
+
+Aşama 6 — Güvenlik ve yayına hazırlık
+
+- Güvenlik kontrolleri.
+- Testler.
+- Performans.
+- Yedekleme.
+- Beta yayın.
+
+Aşama 7 — Büyüme
+
+- Yeni özellikler.
+- Ölçeklendirme.
+- Topluluk araçları.
+- Çok dillilik.
+- Gelişmiş analitik.
+
+20. GELİŞTİRME KURALLARI
+
+1. Çalışan kod gereksiz yere silinmemelidir.
+2. Her değişiklik test edilmelidir.
+3. Güvenlikten ödün verilmemelidir.
+4. Kullanıcı verileri korunmalıdır.
+5. Gizli bilgiler GitHub'a yüklenmemelidir.
+6. Kod düzenli ve sürdürülebilir olmalıdır.
+7. Teknoloji kararları gerekçelendirilmelidir.
+8. Belirsiz kararlar kesinleşmiş gibi sunulmamalıdır.
+9. Gereksiz belge çoğaltılmamalıdır.
+10. Ana proje belgesi güncel tutulmalıdır.
+
+21. AÇIK KARARLAR
+
+Henüz kesinleştirilmemiş konular:
+
+- Veritabanı tercihi.
+- Backend teknolojisi.
+- Frontend teknolojisi.
+- Hosting sağlayıcısı.
+- Dosya depolama yöntemi.
+- E-posta servisi.
+- Hakem anonimliği.
+- Moderasyon itiraz süreleri.
+- Veri saklama süreleri.
+- Gelecekteki gelir modeli.
+
+Bu kararlar mevcut kod tabanı, maliyet, güvenlik ve ihtiyaçlar incelendikten sonra verilecektir.
+
+---
+
+PROJE SAHİPLİĞİ
+
+SPINOZA'nın kurucusu ve proje sahibi Reginald Rodion Özsoy'dur.
+
+Bu sahiplik beyanı, platform kullanıcılarının kendi eserleri üzerindeki telif haklarını değiştirmez.
+
+SPINOZA — Bilginin ve düşüncenin özgür alanı.
