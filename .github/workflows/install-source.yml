@@ -1,0 +1,55 @@
+
+name: Install SPINOZA source archive
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'SPINOZA_SOURCE_v0.1.0.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  install-and-verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Extract source files
+        run: |
+          mkdir -p /tmp/spinoza-source
+          unzip -q SPINOZA_SOURCE_v0.1.0.zip -d /tmp/spinoza-source
+          cp -an /tmp/spinoza-source/. .
+          rm -f SPINOZA_SOURCE_v0.1.0.zip
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Verify source
+        run: |
+          npm run typecheck --if-present
+          npm run test --if-present
+          npm run build --if-present
+
+      - name: Commit verified source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "Install SPINOZA application source v0.1.0"
+          git push origin HEAD:main
